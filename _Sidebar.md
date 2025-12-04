@@ -16,7 +16,7 @@
 ## 🌱 Git
 - [Git Basics](Git/Basics)
 - [Commands](Git/Commands)
-- [operating procedures](Git/operating procedures)
+- [Operating procedures](Git/Operating procedures)
 - [VSCode Integration](Git/VSCodeIntegration)
 
 ## 🧩 VSCode
@@ -40,14 +40,3 @@
 - [Hypothesis Testing](Statistics/HypothesisTesting)
 - [ML Basics](Statistics/MLBasics)
 - [Distributions](Statistics/Distributions)
-
-
-
-
-
-
-
-
-
-
-
