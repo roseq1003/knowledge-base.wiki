@@ -1,4 +1,4 @@
-# ✏️ Markdown 基礎・応用・表まとめ
+# ✏️ Markdown 文法まとめ
 
 ---
 
@@ -18,10 +18,45 @@
 ~~取り消し線~~
 ```
 
-## ■ 箇条書き
+## ■ リスト
+### 箇条書き
 ```
-- item
-  - sub item
+- item1
+- item2
+  - child
+```
+
+### 番号付き
+```
+1. first
+2. second
+```
+
+## ■ コード
+### インライン
+```
+`command`
+```
+
+### 複数行（言語指定）
+```
+bash
+Copy code
+git status
+yaml
+Copy code
+```
+
+## ■ 引用
+```
+> これは引用です
+```
+
+## ■ リンク・画像
+```
+[Google](https://google.com)
+
+![代替テキスト](image.png)
 ```
 
 ---
