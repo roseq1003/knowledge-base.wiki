@@ -47,11 +47,6 @@ yaml
 Copy code
 ```
 
-## ■ 引用
-```
-> これは引用です
-```
-
 ## ■ リンク・画像
 ```
 [Google](https://google.com)
