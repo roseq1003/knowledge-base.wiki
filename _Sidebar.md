@@ -1,28 +1,17 @@
 # 📘 Knowledge Base
 
+## 🖥 Information Systems
+- [Fundamentals](InformationSystems/Fundamentals)
+- [System Design](InformationSystems/SystemDesign)
+- [Requirements Definition](InformationSystems/Requirements)
+- [Servers](InformationSystems/Servers)
+
 ## 🐍 Python
 - [Basics](Python/Basics)
 - [Libraries](Python/Libraries)
 - [Coding Style (PEP8)](Python/CodingStyle)
 - [Utilities / Tips](Python/Utilities)
 - [Logging](Python/Logging)
-
-## 📊 Statistics
-- [Basic Statistics](Statistics/Basics)
-- [Hypothesis Testing](Statistics/HypothesisTesting)
-- [ML Basics](Statistics/MLBasics)
-- [Distributions](Statistics/Distributions)
-
-## ✏️ Markdown
-- [Basic Syntax](Markdown/Basics)
-- [Advanced Examples](Markdown/Advanced)
-- [Templates](Markdown/Templates)
-
-## 🖥 Information Systems
-- [Fundamentals](InformationSystems/Fundamentals)
-- [System Design](InformationSystems/SystemDesign)
-- [Requirements Definition](InformationSystems/Requirements)
-- [Servers](InformationSystems/Servers)
 
 ## 🌱 Git
 - [Git Basics](Git/Basics)
@@ -36,7 +25,29 @@
 - [Shortcuts](VSCode/Shortcuts)
 - [Advanced](VSCode/Advanced)
 
+## ✏️ Markdown
+- [Basic Syntax](Markdown/Basics)
+- [Advanced Examples](Markdown/Advanced)
+- [Templates](Markdown/Templates)
+
 ## 🛠 Tools & Resources
 - [Useful Tools](ToolsAndResources/UsefulTools)
 - [Information Gathering](ToolsAndResources/InfoGathering)
 - [Automation Tools](ToolsAndResources/Automation)
+
+## 📊 Statistics
+- [Basic Statistics](Statistics/Basics)
+- [Hypothesis Testing](Statistics/HypothesisTesting)
+- [ML Basics](Statistics/MLBasics)
+- [Distributions](Statistics/Distributions)
+
+
+
+
+
+
+
+
+
+
+
