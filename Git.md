@@ -176,6 +176,12 @@ git remote add origin <url>
 ```
 **説明**：リモートリポジトリを登録  
 **どんな時に使う？**：GitHub と紐付ける時
+**他**：  
+remote = .git/config に保存された URL のニックネーム  
+✔ GitHub と常に接続しているわけではない  
+✔ ただの“住所録”であり、push/pull するときに参照されるだけ  
+✔ clone すると自動で origin が登録される  
+✔ remote が存在するだけでは何も起きない（push されない）  
 
 ---
 
@@ -193,4 +199,4 @@ git push origin main
 git pull origin main
 ```
 **説明**：リモートの変更を取得＆マージ  
-**どんな時に使う？**
+**どんな時に使う？**：Github からコードを引っ張るとき
