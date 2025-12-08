@@ -16,7 +16,7 @@
 ## 🌱 Git
 - [Git Basics](Git/Basics)
 - [Commands](Git/Commands)
-- [Operating procedures](Operating-procedures)
+- [Operating Procedures](Operating-procedures)
 - [VSCode Integration](Git/VSCodeIntegration)
 
 ## 🧩 VSCode
