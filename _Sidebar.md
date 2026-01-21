@@ -1,5 +1,3 @@
-# 📘 Knowledge Base
-
 ## 🖥 Information Systems
 - [Fundamentals](InformationSystems/Fundamentals)
 - [System Design](InformationSystems/SystemDesign)
