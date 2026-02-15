@@ -7,8 +7,6 @@
 ## 🐍 Python
 - [Python Basics](Python/Python Basics)
 - [Python Basics 1](Python/Python Basics/Python Basics 1)
-- [Basics2](Basics2)
-- [Basics3](Basics3)
 - [Libraries](Python/Libraries)
 - [Coding Style (PEP8)](Python/CodingStyle)
 - [Utilities / Tips](Python/Utilities)
