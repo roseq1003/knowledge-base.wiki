@@ -5,7 +5,7 @@
 * [Servers](InformationSystems/Servers)
 
 ## 🐍 Python
-* [Overview](Python-Basics)
+- [Overview](Python-Basics)
   - [Python Basics 1](Python-Basics-1)
 * [Libraries](Python/Libraries)
 * [Coding Style (PEP8)](Python/CodingStyle)
