@@ -1,1 +1,1 @@
-ここは基本的なPythonの仕様とかを書くよ
+Python-Basics-1
