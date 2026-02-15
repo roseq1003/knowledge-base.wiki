@@ -5,6 +5,7 @@
 - [Servers](InformationSystems/Servers)
 
 ## 🐍 Python
+- [Basics](Python/Basics)
 - [Page_1](Python/Basics/Page_1)
 - [Basics2](Basics2)
 - [Basics3](Basics3)
