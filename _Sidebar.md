@@ -1,16 +1,16 @@
 ## 🖥 Information Systems
-- [Fundamentals](InformationSystems/Fundamentals)
-- [System Design](InformationSystems/SystemDesign)
-- [Requirements Definition](InformationSystems/Requirements)
-- [Servers](InformationSystems/Servers)
+* [Fundamentals](InformationSystems/Fundamentals)
+* [System Design](InformationSystems/SystemDesign)
+* [Requirements Definition](InformationSystems/Requirements)
+* [Servers](InformationSystems/Servers)
 
 ## 🐍 Python
-- [Overview](Python-Basics)
+* [Overview](Python-Basics)
   * [Python Basics 1](Python-Basics-1)
-- [Libraries](Python/Libraries)
-- [Coding Style (PEP8)](Python/CodingStyle)
-- [Utilities / Tips](Python/Utilities)
-- [Logging](Python/Logging)
+* [Libraries](Python/Libraries)
+* [Coding Style (PEP8)](Python/CodingStyle)
+* [Utilities / Tips](Python/Utilities)
+* [Logging](Python/Logging)
 
 ## 🌱 Git
 - [Git Basics](Git/Basics)
