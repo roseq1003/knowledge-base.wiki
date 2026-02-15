@@ -25,7 +25,7 @@
 - [Advanced](VSCode/Advanced)
 
 ## ✏️ Markdown
-- [Basic Syntax](Markdown/Basic-Syntax)
+- [Basic Syntax](Markdown/Basic Syntax)
 - [Advanced Examples](Markdown/Advanced)
 - [Templates](Markdown/Templates)
 
