@@ -1,9 +1,3 @@
-## 🖥 Information Systems
-- [Fundamentals](InformationSystems/Fundamentals)
-- [System Design](InformationSystems/SystemDesign)
-- [Requirements Definition](InformationSystems/Requirements)
-- [Servers](InformationSystems/Servers)
-
 ## 🐍 Python
 - [Overview](Python-Basics)
   - [Python Basics 1](Python-Basics-1)
