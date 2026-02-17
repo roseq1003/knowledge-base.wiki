@@ -1,16 +1,26 @@
 ## 🐍 Python
-- [概要](Python-Basics)
-  - [Python Basics 1](Python-Basics-1)
-- [Libraries](Python/Libraries)
-- [Coding Style (PEP8)](Python/CodingStyle)
-- [Utilities / Tips](Python/Utilities)
-- [Logging](Python/Logging)
+- [Python概要](Python-overview)
+- [Python基礎](Python-Basics)
+  - [Python基礎1](Python-Basics-1)
+  - [Python基礎2](Python-Basics-2)
+  - [Python基礎3](Python-Basics-3)
+- [ライブラリー](Libraries)
+  - [ライブラリー1](Libraries1)
+  - [ライブラリー2](Libraries2)
+- [メソッド](method)
+  - [メソッド1(method-1)]
+  - [メソッド2(method-2)]
+- [ユーティリティー](Utilities)
+- [ログ](Logging)
 
 ## 🌱 Git
-- [Git基礎](Git/Basics)
+- [Git概要](Git-overview)
+- [Git基礎](Git-Basics)
+  - [Git基礎1](Git-Basics1)
+  - [Git基礎2](Git-Basics2)
+- [ケース別の使い方](Git/CaseStudy)
 - [ケース別の使い方](Git/CaseStudy)
 - [Operating Procedures](Operating-procedures)
-- [VSCode Integration](Git/VSCodeIntegration)
 
 ## 🧩 VSCode
 - [Basic Usage](VSCode/Basics)
