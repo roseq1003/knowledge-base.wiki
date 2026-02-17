@@ -1,4 +1,4 @@
-① まだローカルをGit管理していない場合
+### ① まだローカルをGit管理していない場合
 
 まず、VSCodeでそのプロジェクトフォルダを開いてね。
 
@@ -33,3 +33,40 @@ git push -u origin main
 
 
 これで完了 🎉
+
+  
+### ② すでにGit管理済み（.gitフォルダがある）場合
+
+確認：
+
+ls -a
+
+
+.git があればOK。
+
+その場合は：
+
+git add .
+git commit -m "Initial commit"
+git push -u origin main
+
+🔥 VSCodeのGUIでやる方法（ターミナル使わない）
+
+左側の「ソース管理」アイコンをクリック
+
+「リポジトリを初期化」ボタンを押す（まだなら）
+
+「＋」で全部ステージ
+
+メッセージに Initial commit と入力
+
+「コミット」
+
+「ブランチを公開」または「同期」
+  
+### ⚠️ よくあるミス
+
+READMEがGitHub側にあるとpushできないことがある
+→ その場合は：
+
+git pull origin main --allow-unrelated-histories
