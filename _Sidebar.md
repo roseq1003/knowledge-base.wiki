@@ -1,9 +1,9 @@
 ## 🐍 Python
-- [Python概要](Python-overview)
-- [Python基礎](Python-Basics)
-  - [Python基礎1](Python-Basics-1)
-  - [Python基礎2](Python-Basics-2)
-  - [Python基礎3](Python-Basics-3)
+- [Python概要](PythonOverview)
+- [Python基礎](PythonBasics)
+  - [Python基礎1](PythonBasics-1)
+  - [Python基礎2](PythonBasics-2)
+  - [Python基礎3](PythonBasics-3)
 - [ライブラリー](Libraries)
   - [ライブラリー1](Libraries1)
   - [ライブラリー2](Libraries2)
@@ -14,12 +14,13 @@
 - [ログ](Logging)
 
 ## 🌱 Git
-- [Git概要](Git-overview)
-- [Git基礎](Git-Basics)
-  - [Git基礎1](Git-Basics1)
-  - [Git基礎2](Git-Basics2)
-- [ケース別の使い方](Git/CaseStudy)
-- [ケース別の使い方](Git/CaseStudy)
+- [Git概要](GitOverview)
+- [Git基礎](GitBasics)
+  - [Git基礎1](GitBasics-1)
+  - [Git基礎2](GitBasics-2)
+- [ケース別の使い方](CaseStudy)
+  - [ケース別の使い方1](CaseStudy-1)
+  - [ケース別の使い方2](CaseStudy-2)
 - [Operating Procedures](Operating-procedures)
 
 ## 🧩 VSCode
@@ -29,7 +30,7 @@
 - [Advanced](VSCode/Advanced)
 
 ## ✏️ Markdown
-- [Basic Syntax](Basic-Syntax)
+- [基礎的な使い方](MarkdownBasics)
 - [Advanced Examples](Markdown/Advanced)
 - [Templates](Markdown/Templates)
 
