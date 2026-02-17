@@ -77,3 +77,118 @@ git commit -m "変更内容"
 git push
 
 もう -u origin main は不要。
+
+
+```
+Gitの超ざっくり構造
+
+Gitには大きく3つの状態がある：
+
+① 作業フォルダ（Working Directory）
+② ステージ（Index）
+③ コミット履歴（Repository）
+
+
+そして
+
+ローカル → リモート（GitHub）
+
+
+という流れ。
+
+① git init
+git init
+
+🔹 何してる？
+
+.git フォルダを作る
+
+「このフォルダをGit管理下に置く」と宣言している
+
+.git の中に
+
+コミット履歴
+
+ブランチ情報
+
+設定
+
+が保存される。
+
+👉 Gitが使える状態にするスイッチ。
+
+② git remote add origin URL
+git remote add origin https://github.com/...
+
+🔹 何してる？
+
+「このローカルリポジトリの送信先はここです」と登録している
+
+用語
+
+remote = リモート先
+
+origin = リモートの名前（慣習）
+
+URL = GitHubの場所
+
+👉 「GitHubとの接続設定」
+
+確認：
+
+git remote -v
+
+③ git add .
+git add .
+
+🔹 何してる？
+
+作業フォルダ → ステージに移動。
+
+変更を「次のコミットに含めるよ」と予約している。
+
+. は「全部」。
+
+④ git commit -m "Initial commit"
+git commit -m "Initial commit"
+
+🔹 何してる？
+
+ステージ → 履歴に確定保存。
+
+つまり：
+
+「この瞬間のスナップショットを保存」
+
+-m はメッセージ。
+
+⑤ git branch -M main
+git branch -M main
+
+🔹 何してる？
+
+今のブランチ名を main に変更している。
+
+昔は master がデフォルトだった。
+
+-M は強制リネーム。
+
+⑥ git push -u origin main
+git push -u origin main
+
+🔹 何してる？
+
+ローカルの main を
+GitHub（origin）の main に送信。
+
+-u の意味
+
+「今後このブランチは origin/main を追跡する」
+
+だから次からは：
+
+git push
+
+
+だけでOK。
+```
