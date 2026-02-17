@@ -15,9 +15,9 @@
 
 ## 🌱 Git
 - [Git概要](GitOverview)
-- [Git基礎](GitBasics)
-  - [Git基礎1](GitBasics-1)
-  - [Git基礎2](GitBasics-2)
+- [Gitコマンド](GitCommand)
+  - [Gitコマンド1](GitCommand-1)
+  - [Gitコマンド2](GitCommand-2)
 - [ケース別の使い方](CaseStudy)
   - [ケース別の使い方1](CaseStudy-1)
   - [ケース別の使い方2](CaseStudy-2)
