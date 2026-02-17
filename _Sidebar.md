@@ -15,6 +15,8 @@
 
 ## 🌱 Git
 - [Git概要](GitOverview)
+- [Git用語](GitWord)
+  - [Branchとは？](GitBranch)
 - [Gitコマンド](GitCommand)
   - [Gitコマンド1](GitCommand-1)
   - [Gitコマンド2](GitCommand-2)
