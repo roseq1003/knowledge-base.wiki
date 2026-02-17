@@ -8,8 +8,8 @@
   - [ライブラリー1](Libraries1)
   - [ライブラリー2](Libraries2)
 - [メソッド](method)
-  - [メソッド1(method-1)]
-  - [メソッド2(method-2)]
+  - [メソッド1](method-1)
+  - [メソッド2](method-2)
 - [ユーティリティー](Utilities)
 - [ログ](Logging)
 
