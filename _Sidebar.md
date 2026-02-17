@@ -1,5 +1,5 @@
 ## 🐍 Python
-- [Overview](Python-Basics)
+- [概要](Python-Basics)
   - [Python Basics 1](Python-Basics-1)
 - [Libraries](Python/Libraries)
 - [Coding Style (PEP8)](Python/CodingStyle)
@@ -7,8 +7,8 @@
 - [Logging](Python/Logging)
 
 ## 🌱 Git
-- [Git Basics](Git/Basics)
-- [Commands](Git/Commands)
+- [Git基礎](Git/Basics)
+- [ケース別の使い方](Git/CaseStudy)
 - [Operating Procedures](Operating-procedures)
 - [VSCode Integration](Git/VSCodeIntegration)
 
