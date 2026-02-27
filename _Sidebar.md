@@ -1,7 +1,7 @@
 ## 🐍 Python
 - [Python概要](PythonOverview)
 - [Python基礎](PythonBasics)
-  - [Python基礎1](PythonBasics-1)
+  - [pip の正しい使い方](PythonBasics-1)
   - [Python基礎2](PythonBasics-2)
   - [Python基礎3](PythonBasics-3)
 - [ライブラリー](Libraries)
