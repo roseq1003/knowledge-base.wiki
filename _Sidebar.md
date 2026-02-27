@@ -2,7 +2,7 @@
 - [Python概要](PythonOverview)
 - [Python基礎](PythonBasics)
   - [pip の正しい使い方](PythonBasics-1)
-  - [Python基礎2](PythonBasics-2)
+  - [python -m は何をしているのか？](PythonBasics-2)
   - [Python基礎3](PythonBasics-3)
 - [ライブラリー](Libraries)
   - [ライブラリー1](Libraries1)
