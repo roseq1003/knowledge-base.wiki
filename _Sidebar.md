@@ -22,7 +22,7 @@
   - [Gitコマンド2](GitCommand-2)
 - [ケース別の使い方](CaseStudy)
   - [コミット ~ プッシュの方法](CaseStudy-1)
-  - [ケース別の使い方2](CaseStudy-2)
+  - [git を間違った場所に作ってしまったとき](CaseStudy-2)
 - [ブランチの運用方針](BasicOperationalPolicy)
 - [Operating Procedures](Operating-procedures)
 
