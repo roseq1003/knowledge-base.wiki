@@ -23,6 +23,7 @@
 - [ケース別の使い方](CaseStudy)
   - [ケース別の使い方1](CaseStudy-1)
   - [ケース別の使い方2](CaseStudy-2)
+- [ブランチの運用方針](BasicOperationalPolicy)
 - [Operating Procedures](Operating-procedures)
 
 ## 🧩 VSCode
