@@ -4,7 +4,7 @@
   - [pip の正しい使い方](PythonBasics-1)
   - [python -m は何をしているのか？](PythonBasics-2)
   - [Python基礎3](PythonBasics-3)
-- [ライブラリー](Libraries)
+[ライブラリー]
   - [tkinter](Libraries1)
   - [ライブラリー2](Libraries2)
 - [メソッド](method)
