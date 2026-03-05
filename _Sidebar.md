@@ -5,7 +5,7 @@
   - [python -m は何をしているのか？](PythonBasics-2)
   - [Python基礎3](PythonBasics-3)
 - [ライブラリー](Libraries)
-  - [ライブラリー1](Libraries1)
+  - [tkinter](Libraries1)
   - [ライブラリー2](Libraries2)
 - [メソッド](method)
   - [メソッド1](method-1)
