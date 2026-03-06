@@ -6,27 +6,28 @@ https://github.com/roseq1003/knowledge-base/tree/main/create_package
 フォルダは下記ように専用のフォルダを用意したほうがいいと思う。今後の説明ではこのパスを用いる。<br>
 パス： C:\Users\●●\Desktop\Python_env\Project\Ext_spetification<br>
 
-- VSCodeを立ち上げ、作成したフォルダーを開き、DLしたcreate_package.pyを置く。<br>
+- 作成したフォルダーにDLしたcreate_package.pyを置く。<br>
 
-- VSCode上で、作成したフォルダー内にPJフォルダ構成を作成する。<br>
+- VSCode上で、下記の手順でPJフォルダ構成を作成する。<br>
 ```
-⓵ Ctrl + Shift + P でコマンドパレット
+※ VSCode上では上記で作成したフォルダーを開いておいてね！
+⓵ Ctrl + Shift + P でコマンドパレットをひらく
 ⓶ Tasks: Run Task を実行
 ⓷ "Create Python Package"を選択
 ⓸ パッケージ名を入力。ex. my_pkg
-⓹ 任意で依存パッケージを入力。あとpip installできるのでここではなくてもok。
-⓺ パッケージが構成されるため、フォルダーを確認する。
+⓹ 任意で依存パッケージを入力。あとpip installできるのでここではなくてもok
+⓺ パッケージが構成されるため、フォルダーを確認する
 ⓻ create_package.pyは削除
 ```
 
 - VSCodeのターミナルで、カレントディレクトリを作成したフォルダにする。<br>
 ```
-cd C:\Users\●●\Desktop\Python_env\Project\Ext_spetification
+cd C:\Users\●●\Desktop\Python_env\Project\Ext_spetification\"作成時のパッケージ名"
 ```
 
-- VSCodeのターミナルで、venv実行(仮想環境作成)
+- VSCodeのターミナルで、venv実行(仮想環境作成)する。
 ```
-python -m venv 
+python -m venv .venv
 ```
 
 
