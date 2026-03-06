@@ -34,12 +34,10 @@
 ## 🧩 VSCode
 - [Basic Usage](VSCode/Basics)
 - [Extensions](VSCode/Extensions)
-- [Shortcuts](VSCode/Shortcuts)
-- [Advanced](VSCode/Advanced)
+- [ショートカット](VSCodeShortcuts)
 
 ## ✏️ Markdown
-- [基礎的な使い方](MarkdownBasics)
-- [Advanced Examples](Markdown/Advanced)
+- [基礎的な書き方](MarkdownBasics)
 - [Templates](Markdown/Templates)
 
 ## 📊 Statistics
