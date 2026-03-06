@@ -1,7 +1,8 @@
 ## 前提として、VSCodeでタスク構成の設定とパッケージ作成スクリプト(.py)下からDLできる。たぶんすぐできる。<br>
 https://github.com/roseq1003/knowledge-base/tree/main/create_package
+
 ---
-## (1) 仮想環境構築
+## (1) フォルダ構成構築
 - 適当にそのPJを格納するフォルダをつくる。<br>
 フォルダは下記ように専用のフォルダを用意したほうがいいと思う。今後の説明ではこのパスを用いる。<br>
 パス： C:\Users\●●\Desktop\Python_env\Project\Ext_spetification<br>
@@ -19,22 +20,19 @@ https://github.com/roseq1003/knowledge-base/tree/main/create_package
 ⓺ パッケージが構成されるため、フォルダーを確認する
 ⓻ create_package.pyは削除
 ```
-
+---
+## (2) 仮想環境構築
 - VSCodeのターミナルで、カレントディレクトリを作成したフォルダにする。<br>
 ```
 cd C:\Users\●●\Desktop\Python_env\Project\Ext_spetification\"作成時のパッケージ名"
 ```
 
-- VSCodeのターミナルで、venv実行(仮想環境作成)する。
+- VSCodeのターミナルで、venv実行(仮想環境作成)する。<br>
 ```
-python -m venv .venv
+python -m venv venv
+※ 二個目のvenvが仮想環境名
 ```
 
-
-
-
----
-## (2) PJフォルダ構成を構築
-
-
+- 作成したらVSCodeから"新しい環境が作成されました。これをワークスペース フォルダーに選択しますか?"が表示されるため"はい"を押す。<br>
+⇒ これで仮想環境の構築完了！！
 ---
