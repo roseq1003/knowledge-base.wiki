@@ -195,7 +195,7 @@ def add_numbers(a: float, b: float) -> float:
 
 ---
 
-# 2. 中規模〜大規模アプリの場合（MV*風）
+# 8.2. 中規模〜大規模アプリの場合（MV*風）
 
 ```
 your_app/
@@ -212,7 +212,7 @@ your_app/
 
 ---
 
-# 3. よくある疑問とベストプラクティス
+# 8.3. よくある疑問とベストプラクティス
 
 ### ◆ main.py に何を書く？
 **起動だけ。**  
@@ -242,7 +242,7 @@ pyinstaller -F -w your_app/main.py --add-data "app/resources;app/resources"
 
 ---
 
-# 4. 用途別テンプレ
+# 8.4. 用途別テンプレ
 
 ## 最小テンプレ
 ```
