@@ -14,6 +14,8 @@
 - [開発tips](development)
   - [UIを用いた開発の初歩](UI-development)
 - [ログ](Logging)
+- [共通用語](CommonTerms)
+
 
 ## 🌱 Git
 - [Git概要](GitOverview)
@@ -27,6 +29,7 @@
   - [git を間違った場所に作ってしまったとき](CaseStudy-2)
 - [ブランチの運用方針](BasicOperationalPolicy)
 - [Operating Procedures](Operating-procedures)
+
 
 ## 🧩 VSCode
 - [Basic Usage](VSCode/Basics)
