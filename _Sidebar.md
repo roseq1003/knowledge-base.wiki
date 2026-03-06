@@ -13,6 +13,7 @@
 - [ユーティリティー](Utilities)
 - [開発tips](development)
   - [UIを用いた開発の初歩](UI-development)
+  - [新規プロジェクトの立上手順](StartUpPJ)
 - [ログ](Logging)
 - [共通用語](CommonTerms)
 
