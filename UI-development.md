@@ -97,3 +97,185 @@ flowchart LR
 - 権限と表示が一致しているか？
 - 状態遷移は限定されているか？
 ```
+
+## 8. UIがある場合のフォルダ構成
+# Tkinter アプリ開発時のフォルダ構成ガイド
+
+## 結論
+**`main.py` は起動専用にする。**  
+Tkinter のウィジェット定義や画面構成は **別モジュールに分離** すると保守しやすい。
+
+---
+
+# 8.1. 最小構成（小規模アプリ向け）
+
+```
+your_app/
+├─ app/
+│  ├─ __init__.py
+│  ├─ ui.py          # Tkinterの画面（FrameやAppクラス）を定義
+│  ├─ logic.py       # ビジネスロジックやデータ処理
+│  ├─ utils.py       # 共通ユーティリティ
+│  └─ resources/
+│     ├─ icons/
+│     └─ styles/
+├─ main.py            # エントリポイント
+├─ requirements.txt
+└─ tests/
+```
+
+---
+
+## main.py（起動専用）
+
+```python
+from app.ui import App
+
+def main():
+    app = App()
+    app.mainloop()
+
+if __name__ == "__main__":
+    main()
+```
+
+---
+
+## ui.py（UI定義）
+
+```python
+import tkinter as tk
+from tkinter import ttk
+from .logic import add_numbers
+
+class App(tk.Tk):
+    def __init__(self):
+        super().__init__()
+        self.title("サンプルアプリ")
+        self.geometry("360x160")
+        self._build()
+
+    def _build(self):
+        self.var_a = tk.StringVar()
+        self.var_b = tk.StringVar()
+        self.var_result = tk.StringVar(value="結果がここに表示されます")
+
+        frm = ttk.Frame(self, padding=12)
+        frm.pack(fill="both", expand=True)
+
+        ttk.Label(frm, text="A").grid(row=0, column=0, sticky="w")
+        ttk.Entry(frm, textvariable=self.var_a, width=12).grid(row=0, column=1)
+
+        ttk.Label(frm, text="B").grid(row=1, column=0, sticky="w")
+        ttk.Entry(frm, textvariable=self.var_b, width=12).grid(row=1, column=1)
+
+        ttk.Button(frm, text="加算", command=self.on_add).grid(row=2, column=0, columnspan=2, pady=6)
+        ttk.Label(frm, textvariable=self.var_result).grid(row=3, column=0, columnspan=2, sticky="w")
+
+        for i in range(2):
+            frm.columnconfigure(i, weight=1)
+
+    def on_add(self):
+        try:
+            a = float(self.var_a.get())
+            b = float(self.var_b.get())
+            self.var_result.set(f"結果: {add_numbers(a, b)}")
+        except ValueError:
+            self.var_result.set("数値を入力してください")
+```
+
+---
+
+## logic.py（UIと独立）
+
+```python
+def add_numbers(a: float, b: float) -> float:
+    return a + b
+```
+
+---
+
+# 2. 中規模〜大規模アプリの場合（MV*風）
+
+```
+your_app/
+├─ app/
+│  ├─ app.py              # Tk() 作成・画面遷移
+│  ├─ views/              # 各画面
+│  ├─ controllers/        # UIイベント処理
+│  ├─ models/             # 状態・データ
+│  ├─ services/           # ファイル・API・DB
+│  ├─ utils/              # 共通処理
+│  └─ resources/          # リソース
+└─ main.py
+```
+
+---
+
+# 3. よくある疑問とベストプラクティス
+
+### ◆ main.py に何を書く？
+**起動だけ。**  
+UIやロジックを詰め込まない。
+
+### ◆ リソースパスの扱い（PyInstaller対応）
+
+```python
+import sys, os
+
+def resource_path(*parts: str) -> str:
+    base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.dirname(__file__)))
+    return os.path.join(base, "app", "resources", *parts)
+```
+
+### ◆ 設定ファイル
+`resources/config.toml` のようにして読み込む。
+
+### ◆ テスト
+UI依存部分は極力減らし、`models` / `services` / `logic` を pytest で検証。
+
+### ◆ 配布
+例：PyInstaller
+```
+pyinstaller -F -w your_app/main.py --add-data "app/resources;app/resources"
+```
+
+---
+
+# 4. 用途別テンプレ
+
+## 最小テンプレ
+```
+your_app/
+├─ app/
+│  ├─ ui.py
+│  └─ logic.py
+└─ main.py
+```
+
+## 拡張テンプレ
+```
+your_app/
+├─ app/
+│  ├─ app.py
+│  ├─ views/
+│  ├─ controllers/
+│  ├─ services/
+│  ├─ models/
+│  ├─ utils/
+│  └─ resources/
+└─ main.py
+```
+
+---
+
+# どの構成を選ぶべき？
+
+- **画面1〜2、機能少ない** → 最小構成  
+- **画面数増える・ファイル処理やDB含む** → MV*構成
+
+川野さんのプロジェクト（パーティクルモニタ＋CSV解析＋通知など）であれば、  
+**UI・解析ロジック・サービスを分離する拡張構成**が長期運用に相性いいです。
+
+
+
