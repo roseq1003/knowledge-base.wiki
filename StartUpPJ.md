@@ -1,4 +1,4 @@
-## 前提として、VSCodeでタスク構成の設定とパッケージ作成スクリプト(.py)下からDLできる。たぶんすぐできる。<br>
+## 前提として、VSCodeでタスク構成の設定とパッケージ作成スクリプト(.py)のDLが必要。たぶん下のURLみればすぐできる。<br>
 https://github.com/roseq1003/knowledge-base/tree/main/create_package
 
 ---
