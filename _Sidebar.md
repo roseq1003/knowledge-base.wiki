@@ -1,3 +1,7 @@
+## 💻 情報工学全般
+- [ネットワーク]
+  - [TCP/IP](tcp-ip)
+
 ## 🐍 Python
 - [Python概要](PythonOverview)
 - [Python基礎](PythonBasics)
@@ -31,16 +35,10 @@
 ## ▤ SQLite3
 - [SQL基礎](SQLOverview)
 
-
 ## 🧩 VSCode
 - [Basic Usage](VSCode/Basics)
 - [Extensions](VSCode/Extensions)
 - [ショートカット](VSCodeShortcuts)
-
-## 💻 情報工学全般
-- [ネットワーク]
-  - [TCP/IP](tcp-ip)
-- 
 
 ## ✏️ Markdown
 - [基礎的な書き方](MarkdownBasics)
