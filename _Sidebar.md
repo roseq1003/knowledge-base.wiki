@@ -12,6 +12,7 @@
   - [UIを用いた開発の初歩](UI-development)
   - [新規プロジェクトの立上手順](StartUpPJ)
 - [ログ](Logging)
+- [クラスのお勉強](class)
 - [共通用語](CommonTerms)
 
 ## 🌱 Git
