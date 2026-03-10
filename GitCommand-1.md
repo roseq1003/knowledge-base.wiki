@@ -131,6 +131,18 @@ git branch new-feature
 **どんな時に使う？**：ブランチだけ先に作っておきたい時
 
 ---
+## ■ git branch -m <name>
+```bash
+git branch -m gui-feature
+```
+**説明**：ブランチ名変更<br>
+**どんな時に使う？**：ブランチ名変更したいとき。
+※ ローカルのブランチ名を変更してプッシュしたら、リモートのほうはブランチが増えるため不必要な場合は削除する。
+```
+git push origin --delete old-branch-name
+```
+
+---
 
 ## ■ git switch <branch>（推奨）
 ```bash
