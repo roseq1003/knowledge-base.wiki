@@ -6,7 +6,7 @@
   - [Python基礎3](PythonBasics-3)
 - [ライブラリー](Libraries)
   - [tkinter](Libraries1)
-  - [ライブラリー2](Libraries2)
+  - [pathlib](Libraries2)
 - [ユーティリティー](Utilities)
 - [開発tips](development)
   - [UIを用いた開発の初歩](UI-development)
