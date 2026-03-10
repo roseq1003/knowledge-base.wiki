@@ -37,9 +37,9 @@
 - [Extensions](VSCode/Extensions)
 - [ショートカット](VSCodeShortcuts)
 
-## ネットワーク
+## 💻 情報工学全般
 - [ネットワーク]
-- [TCP/IP](tcp-ip)
+  - [TCP/IP](tcp-ip)
 - 
 
 ## ✏️ Markdown
