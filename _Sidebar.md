@@ -28,6 +28,10 @@
 - [ブランチの運用方針](BasicOperationalPolicy)
 - [Operating Procedures](Operating-procedures)
 
+## SQLite3
+- [SQL基礎](SQLOverview)
+
+
 ## 🧩 VSCode
 - [Basic Usage](VSCode/Basics)
 - [Extensions](VSCode/Extensions)
