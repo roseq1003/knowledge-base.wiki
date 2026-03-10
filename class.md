@@ -18,13 +18,8 @@
 7. [`super()` と MRO（メソッド解決順序）](#super-と-mroメソッド解決順序)
 8. [抽象基底クラス(ABC)とProtocol](#抽象基底クラスabcとprotocol)
 9. [プロパティ（`@property`）とカプセル化](#プロパティpropertyとカプセル化)
-10. [データクラス（`@dataclass`）](#データクラスdataclass)
-11. [特殊メソッド（dunder）入門](#特殊メソッドdunder入門)
-12. [型ヒントと`typing`](#型ヒントとtyping)
-13. [スロット（`__slots__`）でメモリ最適化](#スロット__slots__でメモリ最適化)
-14. [コンテキストマネージャ（`with`）](#コンテキストマネージャwith)
-15. [テストしやすいクラス設計のコツ](#テストしやすいクラス設計のコツ)
-16. [Tkinter/ttk の実例で総仕上げ](#tkinterttk-の実例で総仕上げ)
+10. [テストしやすいクラス設計のコツ](#テストしやすいクラス設計のコツ)
+11. [Tkinter/ttk の実例で総仕上げ](#tkinterttk-の実例で総仕上げ)
 
 ---
 
@@ -201,90 +196,6 @@ class Temperature:
         if value < -273.15:
             raise ValueError("絶対零度未満")
         self._c = value
-```
-
----
-
-## データクラス（`@dataclass`）
-
-ボイラープレート削減（`__init__`, `__repr__`, `__eq__` 等を自動生成）。
-
-```python
-from dataclasses import dataclass
-
-@dataclass(slots=True)
-class User:
-    id: int
-    name: str
-    active: bool = True
-```
-
----
-
-## 特殊メソッド（dunder）入門
-
-- `__repr__` / `__str__`: 表示文字列
-- `__eq__` / `__lt__` など: 比較
-- `__len__` / `__iter__`: コンテナ的ふるまい
-- `__enter__` / `__exit__`: コンテキストマネージャ
-
-```python
-class Box:
-    def __init__(self, items):
-        self._items = list(items)
-    def __len__(self):
-        return len(self._items)
-    def __iter__(self):
-        return iter(self._items)
-```
-
----
-
-## 型ヒントと`typing`
-
-- 可読性・保守性・IDE補完向上。
-- ランタイム強制はしない（静的解析ツールと併用）。
-
-```python
-from typing import Iterable, Optional
-
-def total(xs: Iterable[int], start: int = 0) -> int:
-    s = start
-    for x in xs:
-        s += x
-    return s
-```
-
-Tkinter では `master: tk.Misc` のように **広い受け口の型**にしておくと、`Tk`/`Toplevel`/`Frame` など柔軟に親を受けられます。
-
----
-
-## スロット（`__slots__`）でメモリ最適化
-
-大量インスタンスで辞書を省き、メモリ削減＆属性名ミスを検出。
-
-```python
-class Point:
-    __slots__ = ("x", "y")
-    def __init__(self, x: float, y: float):
-        self.x = x; self.y = y
-```
-
----
-
-## コンテキストマネージャ（`with`）
-
-リソースの確実な解放を保証。
-
-```python
-class Managed:
-    def __enter__(self):
-        print("enter"); return self
-    def __exit__(self, exc_type, exc, tb):
-        print("exit"); return False  # 例外は握りつぶさない
-
-with Managed() as m:
-    ...
 ```
 
 ---
