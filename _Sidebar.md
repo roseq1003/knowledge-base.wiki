@@ -30,6 +30,7 @@
   - [UIを用いた開発の初歩](UI-development)
   - [新規PJの立上手順](StartUpPJ)
 - [クラスのお勉強](class)
+  - [インスタンス属性、プロパティ、メソッドなど](classEx)
 - [共通用語](CommonTerms)
 
 ## 🌱 Git
