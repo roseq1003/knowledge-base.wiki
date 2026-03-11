@@ -1,117 +1,182 @@
-pathlib チートシート
 
-Pythonでファイルパスを扱うときは os.path より pathlib が推奨されています。
-直感的で読みやすく、クロスプラットフォーム対応です。
+# 📁 Python `pathlib` チートシート
+Python でファイルパスを扱う際には、従来の `os.path` よりも **直感的・安全・クロスプラットフォーム** な `pathlib` が推奨されています。  
+ここでは実務でよく使う操作を中心にまとめます。
 
-1. Pathオブジェクト作成
+---
+
+## 1. Path オブジェクトの作成
+```python
 from pathlib import Path
 
 p = Path("data/file.txt")
+```
 
-現在のディレクトリ
+---
 
-Path.cwd()
+## 2. 現在のディレクトリ / ホームディレクトリ
+```python
+Path.cwd()   # カレントディレクトリ
+Path.home()  # ホームディレクトリ
+```
 
-ホームディレクトリ
+---
 
-Path.home()
-2. パス結合（最重要）
+## 3. パスの結合（最重要）
+```python
 ROOT = Path("project")
 file_path = ROOT / "data" / "lifelog.db"
+```
 
-これは内部的に
-
+内部的にはこれと同じ：
+```python
 ROOT.joinpath("data", "lifelog.db")
+```
 
-と同じ。
+---
 
-3. 絶対パス取得
+## 4. 絶対パス取得
+```python
 Path("file.txt").resolve()
-4. 親ディレクトリ
+```
+
+---
+
+## 5. 親ディレクトリの取得
+```python
 p = Path("/a/b/c/file.txt")
 
-p.parent
-p.parents[0]
-p.parents[1]
-p.parents[2]
+p.parent        # /a/b/c
+p.parents[0]    # /a/b/c
+p.parents[1]    # /a/b
+p.parents[2]    # /a
+```
 
-例
+---
 
-/a/b/c/file.txt
-        ↑ parent
-/a/b/c
-/a/b
-/a
-5. ファイル存在確認
+## 6. ファイルの存在確認
+```python
 p.exists()
 p.is_file()
 p.is_dir()
-6. ファイル作成
+```
+
+---
+
+## 7. ファイル作成
+```python
 Path("test.txt").touch()
-7. ディレクトリ作成
+```
+
+---
+
+## 8. ディレクトリ作成
+```python
 Path("data").mkdir()
+```
 
-親フォルダもまとめて作る
-
+親フォルダごと作る：
+```python
 Path("data/logs").mkdir(parents=True, exist_ok=True)
-8. ファイル読み書き（かなり便利）
+```
 
-書き込み
+---
 
+## 9. ファイルの読み書き（便利）
+
+### 書き込み
+```python
 Path("note.txt").write_text("hello")
+```
 
-読み込み
-
+### 読み込み
+```python
 text = Path("note.txt").read_text()
+```
 
-バイナリ
-
+### バイナリ
+```python
 Path("image.png").read_bytes()
-9. ファイル一覧取得
+```
+
+---
+
+## 10. ファイル一覧取得
+```python
 for p in Path("data").iterdir():
     print(p)
-10. 再帰探索
+```
+
+---
+
+## 11. 再帰探索（サブディレクトリ含む）
+```python
 Path("data").rglob("*.txt")
-11. ファイル名・拡張子
+```
+
+---
+
+## 12. ファイル名・拡張子の取得
+```python
 p = Path("data/file.txt")
 
-p.name
-p.stem
-p.suffix
+p.name      # file.txt
+p.stem      # file
+p.suffix    # .txt
+```
 
-結果
+---
 
-file.txt
-file
-.txt
-12. パス変更
+## 13. パスの変更
 
-拡張子変更
-
+### 拡張子変更
+```python
 p.with_suffix(".json")
+```
 
-ファイル名変更
-
+### ファイル名変更
+```python
 p.with_name("new_file.txt")
-13. 削除
+```
 
-ファイル削除
+---
 
+## 14. 削除
+
+### ファイル削除
+```python
 Path("file.txt").unlink()
+```
 
-フォルダ削除
-
+### フォルダ削除
+```python
 import shutil
 shutil.rmtree("folder")
-14. glob検索
+```
+
+---
+
+## 15. glob 検索
+```python
 Path("logs").glob("*.log")
+```
 
-再帰
-
+再帰：  
+```python
 Path("logs").rglob("*.log")
-15. パスを文字列に変換
+```
+
+---
+
+## 16. パスを文字列に変換
+```python
 str(Path("data/file.txt"))
-16. 実務でよく使うプロジェクトルート取得
+```
+
+---
+
+## 17. 実務で役立つプロジェクトルートの取得
+```python
 from pathlib import Path
 
 ROOT = Path(__file__).resolve()
@@ -119,6 +184,5 @@ ROOT = Path(__file__).resolve()
 while not (ROOT / "pyproject.toml").exists():
     ROOT = ROOT.parent
 
-DBパス
-
 DB_PATH = ROOT / "data" / "lifelog.db"
+```
