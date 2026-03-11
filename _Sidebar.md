@@ -1,6 +1,8 @@
-## 💻 情報工学全般
-- [ネットワーク]
+## 💻 IT全般
+- [ネットワーク](newwork)
   - [TCP/IP](tcp-ip)
+  - [パケット](packet)
+  - [～～](aaa)
 
 ## 🐍 Python
 - [Python概要](PythonOverview)
@@ -49,3 +51,6 @@
 - [Hypothesis Testing](Statistics/HypothesisTesting)
 - [ML Basics](Statistics/MLBasics)
 - [Distributions](Statistics/Distributions)
+
+## 🌀 Others
+- [その他](others)
