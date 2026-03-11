@@ -18,6 +18,7 @@
 - [標準ライブラリ](StdLibraries)
   - [tkinter 基礎](LibTkinter)
   - [tkinter スレッドに関するお話](LibTkinterTh)
+  - [tkinter entryに関するお話](LibTkinterEnt)
   - [pathlib](LibPathlib)
   - [Logger](LibLogger)
 - [外部ライブラリ](ExternalLibraries)
