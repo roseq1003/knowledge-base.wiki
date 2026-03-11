@@ -17,7 +17,7 @@ p = Path("data/file.txt")
 ## 2. 現在のディレクトリ / ホームディレクトリ
 ```python
 Path.cwd()   # カレントディレクトリ
-Path.home()  # ホームディレクトリ
+Path.home()  # ホームディレクトリ(C:\Users\kawano\)
 ```
 
 ---
