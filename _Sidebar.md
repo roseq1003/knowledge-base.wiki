@@ -24,7 +24,7 @@
   - [matplotlib](LibMatplotlib)
 - [ユーティリティー](Utilities)
   - [汎用ロガー](GenPurLogger)
-  - [tkinterひな型]
+  - [tkinterひな型](GenPurTkinter)
 - [開発tips](development)
   - [UIを用いた開発の初歩](UI-development)
   - [新規PJの立上手順](StartUpPJ)
