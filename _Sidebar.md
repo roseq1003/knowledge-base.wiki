@@ -13,6 +13,8 @@
 - [ライブラリー](Libraries)
   - [tkinter](Libraries1)
   - [pathlib](Libraries2)
+  - [pandas](Libraries3)
+  - [matplotlib](Libraries4)
 - [ユーティリティー](Utilities)
 - [開発tips](development)
   - [UIを用いた開発の初歩](UI-development)
