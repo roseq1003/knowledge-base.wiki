@@ -15,6 +15,7 @@
   - [演算子](Operator)
   - [制御構文](ControlSyntax)
   - [関数](function)
+  - [メソッド](method)
 - [標準ライブラリ](StdLibraries)
   - [tkinter 基礎](LibTkinter)
   - [tkinter スレッドに関するお話](LibTkinterTh)
