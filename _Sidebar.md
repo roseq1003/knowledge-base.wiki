@@ -15,12 +15,12 @@
   - [演算子](Operator)
   - [制御構文](ControlSyntax)
   - [関数](function)
-  - [メソッド](method)
   - [クラス](class)
   - [インスタンス属性、プロパティ、メソッドなど](classEx)
 
 - [標準ライブラリ](StdLibraries)
   - [tkinter 基礎](LibTkinter)
+  - [tkinter 良く使うメソッド](method)
   - [tkinter スレッドに関するお話](LibTkinterTh)
   - [tkinter entryに関するお話](LibTkinterEnt)
   - [pathlib](LibPathlib)
