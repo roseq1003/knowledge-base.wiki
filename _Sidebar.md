@@ -17,7 +17,7 @@
   - [関数](function)
   - [メソッド](method)
   - [クラス](class)
-    - [インスタンス属性、プロパティ、メソッドなど](classEx)
+  - [インスタンス属性、プロパティ、メソッドなど](classEx)
 
 - [標準ライブラリ](StdLibraries)
   - [tkinter 基礎](LibTkinter)
