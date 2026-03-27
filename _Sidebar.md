@@ -16,8 +16,6 @@
   - [制御構文](ControlSyntax)
   - [関数](function)
   - [クラス](class)
-  - [インスタンス属性、プロパティ、メソッドなど](classEx)
-
 - [標準ライブラリ](StdLibraries)
   - [tkinter 基礎](LibTkinter)
   - [tkinter 良く使うメソッド](method)
@@ -35,6 +33,7 @@
   - [UIを用いた開発の初歩](UI-development)
   - [新規PJの立上手順](StartUpPJ)
 - [共通用語](CommonTerms)
+- [インスタンス属性、プロパティ、メソッドなど](classEx)
 
 ## 🌱 Git
 - [Git概要](GitOverview)
