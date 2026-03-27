@@ -11,11 +11,14 @@
   - [python -m は何をしているのか？](PythonBasics-2)
   - [Python基礎3](PythonBasics-3)
 - [言語仕様](LanguageSpecifications)
-  - [データ構造](DataStructure)
+  - [データ型とデータ構造](DataStructure)
   - [演算子](Operator)
   - [制御構文](ControlSyntax)
   - [関数](function)
   - [メソッド](method)
+  - [クラス](class)
+    - [インスタンス属性、プロパティ、メソッドなど](classEx)
+
 - [標準ライブラリ](StdLibraries)
   - [tkinter 基礎](LibTkinter)
   - [tkinter スレッドに関するお話](LibTkinterTh)
@@ -31,8 +34,6 @@
 - [開発tips](development)
   - [UIを用いた開発の初歩](UI-development)
   - [新規PJの立上手順](StartUpPJ)
-- [クラスのお勉強](class)
-  - [インスタンス属性、プロパティ、メソッドなど](classEx)
 - [共通用語](CommonTerms)
 
 ## 🌱 Git
