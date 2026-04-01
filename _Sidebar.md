@@ -6,6 +6,7 @@
 - [プロンプトエンジニアリング](prompt-engineering)
   - [汎用プロンプト](general-purpose-prompt)
   - [開発系プロンプト](development-purpose-prompt)
+  - [Python特化型プロンプト](python-purpose-prompt)
 
 ## 🐍 Python
 - [Python概要](PythonOverview)
