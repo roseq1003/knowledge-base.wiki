@@ -19,6 +19,7 @@
   - [演算子](Operator)
   - [制御構文](ControlSyntax)
   - [関数](function)
+    - [無名関数](anonymousfunction)
   - [クラス](class)
 - [標準ライブラリ](StdLibraries)
   - [tkinter](tkinter)
