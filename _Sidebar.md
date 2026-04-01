@@ -4,8 +4,8 @@
   - [パケット](packet)
   - [～～](aaa)
 - [プロンプトエンジニアリング](prompt-engineering)
-  - [汎用プロンプト]
-  - [開発系プロンプト]
+  - [汎用プロンプト](general-purpose-prompt)
+  - [開発系プロンプト](development-purpose-prompt)
 
 ## 🐍 Python
 - [Python概要](PythonOverview)
