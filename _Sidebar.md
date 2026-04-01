@@ -3,6 +3,9 @@
   - [TCP/IP](tcp-ip)
   - [パケット](packet)
   - [～～](aaa)
+- [プロンプトエンジニアリング](prompt-engineering)
+  - [汎用プロンプト]
+  - [開発系プロンプト]
 
 ## 🐍 Python
 - [Python概要](PythonOverview)
