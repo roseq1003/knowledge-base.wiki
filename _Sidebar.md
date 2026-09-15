@@ -52,6 +52,7 @@
   - [コミット ~ プッシュの方法](CaseStudy-1)
   - [git を間違った場所に作ってしまったとき](CaseStudy-2)
 - [ブランチの運用方針](BasicOperationalPolicy)
+- [ブランチの運用方針2](BasicOperationalPolicy2)
 - [Operating Procedures](Operating-procedures)
 
 ## 🧩 VSCode
