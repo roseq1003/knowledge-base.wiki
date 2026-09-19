@@ -30,9 +30,11 @@ cd C:\Users\●●\Desktop\Python_env\Project\Ext_spetification\"作成時のパ
 - VSCodeのターミナルで、venv実行(仮想環境作成)する。<br>
 ```
 python -m venv venv
-※ 二個目のvenvが仮想環境名
+- 二個目のvenvが仮想環境名。<br>
+※ 上のやり方でパッケージ作成したらあらかじめvenv作成されてるので、その場合は削除しといてok
 ```
 
 - 作成したらVSCodeから"新しい環境が作成されました。これをワークスペース フォルダーに選択しますか?"が表示されるため"はい"を押す。<br>
+- このポップアップが出ない場合、venv/Scriptまでいって./activateで仮想環境適用
 ⇒ これで仮想環境の構築完了！！
 ---
