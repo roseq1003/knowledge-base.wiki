@@ -15,7 +15,6 @@
   - [tkinter](tkinter)
     - [tkinter 基礎](LibTkinter)
     - [tkinter 良く使うメソッド](method)
-    - [tkinter スレッドに関するお話](LibTkinterTh)
     - [tkinter entryに関するお話](LibTkinterEnt)
   - [Logger](LibLogger)
 - [外部ライブラリ](ExternalLibraries)
