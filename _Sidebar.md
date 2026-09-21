@@ -7,7 +7,6 @@
 - [Python基礎](PythonBasics)
   - [pip の正しい使い方](PythonBasics-1)
   - [python -m は何をしているのか？](PythonBasics-2)
-  - [Python基礎3](PythonBasics-3)
 - [言語仕様](LanguageSpecifications)
   - [データ型とデータ構造](DataStructure)
   - [演算子](Operator)
