@@ -2,6 +2,7 @@
 - [ネットワーク](newwork)
   - [TCP/IP](tcp-ip)
 - [共通用語](CommonTerms)
+- [UIを用いた開発の初歩](UI-development)
 
 ## 🐍 Python
 - [Python概要](PythonOverview)
@@ -23,9 +24,6 @@
 - [ユーティリティー](Utilities)
   - [汎用ロガー](GenPurLogger)
   - [tkinterひな型](GenPurTkinter)
-- [開発tips](development)
-  - [UIを用いた開発の初歩](UI-development)
-  - [新規PJの立上手順](StartUpPJ)
 - [インスタンス属性、プロパティ、メソッドなど](classEx)
 
 ## HTML
@@ -48,6 +46,7 @@
 - [Basic Usage](VSCode/Basics)
 - [Extensions](VSCode/Extensions)
 - [ショートカット](VSCodeShortcuts)
+- [新規PJの立上手順](StartUpPJ)
 
 ## ✏️ Markdown
 - [基礎的な書き方](MarkdownBasics)
