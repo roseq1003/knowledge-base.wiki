@@ -1,6 +1,7 @@
 ## 💻 IT全般
 - [ネットワーク](newwork)
   - [TCP/IP](tcp-ip)
+- [共通用語](CommonTerms)
 
 ## 🐍 Python
 - [Python概要](PythonOverview)
@@ -25,7 +26,6 @@
 - [開発tips](development)
   - [UIを用いた開発の初歩](UI-development)
   - [新規PJの立上手順](StartUpPJ)
-- [共通用語](CommonTerms)
 - [インスタンス属性、プロパティ、メソッドなど](classEx)
 
 ## HTML
