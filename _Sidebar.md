@@ -33,7 +33,7 @@
 
 ## 🗄️SQL
 - [SQL概要](SqlOverview)
-  -[データの検索](SerchMethod)
+  - [データの検索](SerchMethod)
 
 ## 🌱 Git
 - [Git概要](GitOverview)
