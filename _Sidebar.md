@@ -2,7 +2,7 @@
 
 ## 📚 知識・基礎
 
-[知識の目次](Knowledge)
+[目次](Knowledge)
 
 ### IT・設計の基礎
 
@@ -70,7 +70,7 @@
 
 ## 🛠 実践ガイド・早見表
 
-[実践の目次](Practice)
+[目次](Practice)
 
 - [環境構築・プロジェクト開始](Practice-Setup)
   - [新規Pythonプロジェクトの立ち上げ（Windows・VSCode）](StartUpPJ)
