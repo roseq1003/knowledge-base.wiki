@@ -1,3 +1,5 @@
+[Home](Home) › [知識・基礎](Knowledge)
+
 # HTML/CSS初心者メモ：`div`・`span`・`small`・CSSセレクタ
 
 ## 1. `div` と `span` は何が違うのか
@@ -950,3 +952,8 @@ CSSは基本的に、
 ```
 
 と読めばOK。
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

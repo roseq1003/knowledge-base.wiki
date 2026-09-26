@@ -1,3 +1,5 @@
+[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+
 ## ブランチ名変更
 ```
 git branch -m gui-feature
@@ -6,3 +8,7 @@ git branch -m gui-feature
 ```
 git push origin --delete old-branch-name
 ```
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

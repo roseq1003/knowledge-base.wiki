@@ -1,3 +1,5 @@
+[Home](Home) › [知識・基礎](Knowledge)
+
 # 共通用語まとめ
 ---
 ## ■ コールバック関数
@@ -58,3 +60,8 @@ def select_file(var: tk.StringVar, title="ファイルを選択",
 
 ---
 ## ■ ガベージコレクション
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

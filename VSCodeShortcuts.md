@@ -1,3 +1,5 @@
+[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+
 # ✨ VS Code ショートカット豪華版（Windows向け）
 Python / Markdown / Git をよく使う人のための **実戦チートシート**  
 （KBD表記は VS Code 既定。日本語キーボードは「半角/全角」「かな」などの影響あり）
@@ -168,3 +170,7 @@ Python / Markdown / Git をよく使う人のための **実戦チートシー�
   },
   "python.analysis.typeCheckingMode": "basic"
 }
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

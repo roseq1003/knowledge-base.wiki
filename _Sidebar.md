@@ -1,37 +1,41 @@
-## 💻 IT全般
-- [ネットワーク](newwork)
-  - [TCP/IP](tcp-ip)
+[Home](Home)
+
+## 📚 知識・基礎
+
+[知識の目次](Knowledge)
+
+### IT・設計の基礎
+
 - [共通用語](CommonTerms)
-- [UIを用いた開発の初歩](UI-development)
+- [UIを用いたシステム開発の考え方](UI-development)
 
-## 🐍 Python
+### Python
+
 - [Python概要](PythonOverview)
-- [Python基礎](PythonBasics)
-  - [pip の正しい使い方](PythonBasics-1)
-  - [python -m は何をしているのか？](PythonBasics-2)
-- [言語仕様](LanguageSpecifications)
-  - [関数](function)
-    - [無名関数](anonymous-function)
-  - [クラス](class)
-- [標準ライブラリ](StdLibraries)
-  - [tkinter](tkinter)
-    - [tkinter 基礎](LibTkinter)
-    - [tkinter 良く使うメソッド](method)
-    - [tkinter entryに関するお話](LibTkinterEnt)
-  - [Logger](LibLogger)
-- [外部ライブラリ](ExternalLibraries)
-  - [pandas](LibPandas)
-- [ユーティリティー](Utilities)
-  - [汎用ロガー](GenPurLogger)
-  - [tkinterひな型](GenPurTkinter)
-- [インスタンス属性、プロパティ、メソッドなど](classEx)
+- [Pythonの実行とパッケージ管理](PythonBasics-1)
+- [python -mの仕組み](PythonBasics-2)
+- [無名関数](anonymous-function)
+- [クラス](class)
+- [属性・プロパティ・メソッド](classEx)
+- [tkinterの基礎](LibTkinter)
+- [EntryとStringVarの仕組み](LibTkinterEnt)
 
-## 🌐HTML
+### HTML
+
 - [HTML概要](HtmlOverview)
-- [基本](HtmlBasics)
-- [基本2](HtmlBasics2)
+- [HTML・CSS：div・span・small・セレクタ](HtmlBasics2)
 
-## 🗄️SQL
+### Git
+
+- [Git概要](GitOverview)
+- [ブランチの考え方](GitBranch)
+
+### Markdown
+
+- [Markdownの基礎](MarkdownBasics)
+
+### SQL
+
 - [SQL概要](SQLOverview)
 - [① データの検索](SerchMethod)
   - [SELECTの基本・列の選択](SQL-Search-Basics)
@@ -64,28 +68,43 @@
   - [結合条件・1対多・NULLの注意点](SQL-Join-Pitfalls)
   - [結合と副問い合わせのまとめ](SQL-Join-Summary)
 
-## 🌱 Git
-- [Git概要](GitOverview)
-- [Git用語](GitWord)
-  - [Branchとは？](GitBranch)
-- [Gitコマンド](GitCommand)
-  - [Gitコマンド1](GitCommand-1)
-  - [Gitコマンド2](GitCommand-2)
-- [ケース別の使い方](CaseStudy)
-  - [コミット ~ プッシュの方法](CaseStudy-1)
-  - [git を間違った場所に作ってしまったとき](CaseStudy-2)
-- [ブランチの運用方針](BasicOperationalPolicy)
-- [ブランチの運用方針2](BasicOperationalPolicy2)
+## 🛠 実践ガイド・早見表
 
-## 🧩 VSCode
-- [Basic Usage](VSCode/Basics)
-- [Extensions](VSCode/Extensions)
-- [ショートカット](VSCodeShortcuts)
-- [新規PJの立上手順](StartUpPJ)
+[実践の目次](Practice)
 
-## ✏️ Markdown
-- [基礎的な書き方](MarkdownBasics)
-- [Templates](Markdown/Templates)
+- [環境構築・プロジェクト開始](Practice-Setup)
+  - [新規Pythonプロジェクトの立ち上げ（Windows・VSCode）](StartUpPJ)
 
-## 🌀 Others
-- [その他](others)
+- [開発・運用の手順](Practice-Workflow)
+  - [GitHub Flowの開発フロー](Operating-procedures)
+  - [GitLab・個人開発：作業ごとのfixブランチとMR](BasicOperationalPolicy)
+  - [固定のfix/allブランチを使う開発フロー](BasicOperationalPolicy2)
+  - [コミットからプッシュまで](CaseStudy-1)
+  - [SQLの更新処理の手順・まとめ](SQL-Operation-Practice)
+
+- [コマンド・操作の早見表](Practice-Reference)
+  - [Gitコマンド一覧（用途別）](GitCommand-1)
+  - [Gitのブランチ名変更](GitCommand-2)
+  - [VSCodeショートカット](VSCodeShortcuts)
+  - [pathlib：ファイルパス操作](LibPathlib)
+  - [pandas：データ操作](LibPandas)
+  - [tkinter：入力値の取得とstrip](method)
+  - [HTML・FastAPI連携の基礎メモ](HtmlOverview)
+  - [SQL：検索条件の早見表・実践例](SQL-Search-Examples)
+  - [SQL：INSERT・UPDATE・DELETEの比較](SQL-Operation-Comparison)
+  - [SQL：結合と副問い合わせのまとめ](SQL-Join-Summary)
+
+- [トラブル対処](Practice-Troubleshooting)
+  - [間違った場所でgit initした場合](CaseStudy-2)
+  - [SQL：結合条件・1対多・NULLの注意点](SQL-Join-Pitfalls)
+
+- [テンプレート・再利用コード](Practice-Templates)
+  - [開発向けプロンプト集](development-purpose-prompt)
+  - [Python開発向けプロンプト集](python-purpose-prompt)
+  - [業務改善・資料作成向けプロンプト集](general-purpose-prompt)
+  - [tkinterの実用テンプレートと実装例（基礎解説内）](LibTkinter)
+  - [pandasの前処理テンプレート（早見表内）](LibPandas)
+
+---
+
+[個人メモ・下書き・作成予定](Wiki-Notes)

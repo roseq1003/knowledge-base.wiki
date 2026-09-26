@@ -1,3 +1,5 @@
+[Home](Home) › [知識・基礎](Knowledge)
+
 # 無名関数（lambda）入門
 
 > **対象**: Python 初心者〜中級者 / Git の Wiki 用ページ
@@ -168,3 +170,8 @@ sorted(words, key=lambda s: (len(s), s))
 - *Functional Programming HOWTO*（`map`/`filter`/`reduce`）: https://docs.python.org/3/howto/functional.html
 
 > Wiki のメニュー提案：**言語仕様 > 関数 > 無名関数（lambda）** にこのページを配置すると見通しが良いです。
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

@@ -1,3 +1,5 @@
+[Home](Home) › [知識・基礎](Knowledge)
+
 # Python 実行とパッケージ管理の基本まとめ
 
 このドキュメントでは、Python を使う上で重要な  
@@ -78,3 +80,7 @@ Copy code
 - `pip install` は意図しない Python に入りがちなので非推奨
 
 ---
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

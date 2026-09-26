@@ -1,3 +1,5 @@
+[Home](Home) › [トラブル対処](Practice-Troubleshooting)
+
 git を間違った場所に作ってしまったときの対処方法
 1. まず状況確認（安全チェック）
 Shell# ① Git リポジトリのルートを確認git rev-parse --show-toplevel# ② .git が存在するか確認ls -a# ③ リモート設定の確認git remote -vその他の行を表示する
@@ -78,3 +80,7 @@ Shellgit config --global --add safe.directory /repo/pathその他の行を表示
 
 履歴不要 → .git を削除して作り直し
 履歴必要 → filter-repo / subtree / ベアリポを検討
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

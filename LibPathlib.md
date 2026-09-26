@@ -1,3 +1,5 @@
+[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+
 
 # 📁 Python `pathlib` チートシート
 Python でファイルパスを扱う際には、従来の `os.path` よりも **直感的・安全・クロスプラットフォーム** な `pathlib` が推奨されています。  
@@ -186,3 +188,8 @@ while not (ROOT / "pyproject.toml").exists():
 
 DB_PATH = ROOT / "data" / "lifelog.db"
 ```
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

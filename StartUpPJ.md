@@ -1,3 +1,7 @@
+[Home](Home) › [環境構築・プロジェクト開始](Practice-Setup)
+
+> 対象：Windows・VSCode・Python。既存のパッケージ作成スクリプトとVSCodeタスクを使う手順です。
+
 ## 前提として、VSCodeでタスク構成の設定とパッケージ作成スクリプト(.py)のDLが必要。たぶん下のURLみればすぐできる。<br>
 https://github.com/roseq1003/knowledge-base/tree/main/create_package
 
@@ -38,3 +42,7 @@ python -m venv venv
 - このポップアップが出ない場合、venv/Scriptまでいって./activateで仮想環境適用
 ⇒ これで仮想環境の構築完了！！
 ---
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

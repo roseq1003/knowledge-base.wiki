@@ -1,3 +1,5 @@
+[Home](Home) › [知識・基礎](Knowledge)
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>HTML 基礎メモ</h1><p>FastAPIを使ったWebアプリ開発のためのHTML学習メモ。</p><p>HTMLをすべて暗記することを目的とせず、</p><ul><li><p>HTMLが何を担当するのか</p></li><li><p>基本的なページの作り方</p></li><li><p>よく使うタグ</p></li><li><p>ユーザーからの入力</p></li><li><p>FastAPIとのデータの受け渡し</p></li></ul><p>を確認できるチートシートとして使用する。</p><hr><h1>1. HTMLとは</h1><p>HTML（HyperText Markup Language）は、Webページの<strong>構造や内容を定義する言語</strong>。</p><p>基本的な役割分担は以下。</p><pre><code class="language-text">HTML        → ページの構造・入力欄・ボタン
@@ -399,3 +401,7 @@ SQLite
 </code></pre><p>という考え方を基本とする。</p><p>HTMLは、</p><p><strong>ユーザーとシステムの接点</strong></p><p>と考えると分かりやすい。</p></body></html><!--EndFragment-->
 </body>
 </html>
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

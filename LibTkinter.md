@@ -1,3 +1,5 @@
+[Home](Home) › [知識・基礎](Knowledge)
+
 
 # Tkinter 基礎まとめ
 
@@ -413,3 +415,8 @@ root.mainloop()
 
 必要なら、ドラッグ&ドロップ、設定ファイル保存/復元、ログ出力、バリデーション強化あたりも追記できる。
 
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice) | [テンプレート・再利用コード](Practice-Templates)

@@ -1,3 +1,7 @@
+[Home](Home) › [開発・運用の手順](Practice-Workflow)
+
+> 運用例：GitLab・個人開発向け。変更ごとに作業ブランチを作り、MRで取り込む方式です。
+
 
 # Git 運用ルール（GitLab・個人開発向け）
 
@@ -118,3 +122,8 @@ chore/cleanup-scripts
 川野さんの GitHub Wiki / GitLab Wiki にそのまま貼り付けて使えるように最適化済みです。
 
 必要なら、この内容を **GitLab Wiki 用の階層構造**（Home → Git基本 → 運用ルール → MRフロー 等）に分割した版も作れます。
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

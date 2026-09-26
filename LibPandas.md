@@ -1,3 +1,5 @@
+[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+
 
 # 🐼 pandas 基礎チートシート
 
@@ -322,3 +324,8 @@ daily.to_csv("out/daily.csv", index=False)
 ---
 
 必要に応じて、**グラフ可視化のサンプル集**や**時系列の季節調整**、**ピボット高度化**、**マージ戦略**なども追補できます。リクエストください！
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)

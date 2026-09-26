@@ -1,3 +1,5 @@
+[Home](Home) › [知識・基礎](Knowledge)
+
 
 # Tkinter の Entry と StringVar のバインド仕組みまとめ（完全解説）
 
@@ -153,3 +155,8 @@ _run_process_ui() で参照 → run_step_2/3 に渡す
 - 「MVC 風の Tkinter アーキテクチャ例」
 なども追加でまとめられます！
 
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice) | [テンプレート・再利用コード](Practice-Templates)

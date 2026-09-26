@@ -1,3 +1,5 @@
+[Home](Home) › [知識・基礎](Knowledge)
+
 これを見とけば概要だけはわかる！！<br>
 https://qiita.com/jesus_isao/items/63557eba36819faa4ad9
 
@@ -82,3 +84,7 @@ Git は、変更をスナップショットとして保存する仕組み。
 作業ごとにブランチを使い分け、完成したらマージしてまとめる。
 push は「変更を共有する」、pull は「みんなの変更を取り込む」。
 GitHub を使う場合、プルリクでレビューしながら main に統合する。
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice) | [開発・運用の手順](Practice-Workflow)

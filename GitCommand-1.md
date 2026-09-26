@@ -1,3 +1,5 @@
+[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+
 # 🌱 Git コマンドまとめ（用途別）
 
 このページでは、Git の主要なコマンドを
@@ -413,3 +415,8 @@ git log main..fix/<修正名> --oneline
 - **GitLab：MR → Merge commit（--no-ff）で main に取り込み**
 - **マージ後：main を pull して最新化**
 - **終わったブランチ：削除して整理**
+
+
+---
+
+[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
