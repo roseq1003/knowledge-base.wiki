@@ -28,12 +28,13 @@
 
 ## 🌐HTML
 - [HTML概要](HtmlOverview)
-  - [基本](HtmlBasics)
-  - [基本2](HtmlBasics2)
+- [基本](HtmlBasics)
+- [基本2](HtmlBasics2)
 
 ## 🗄️SQL
 - [SQL概要](SqlOverview)
-  - [データの検索](SerchMethod)
+- [データの検索](SerchMethod)
+- [データの挿入・更新・削除](DataOperation)
 
 ## 🌱 Git
 - [Git概要](GitOverview)
