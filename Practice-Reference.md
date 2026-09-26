@@ -1,20 +1,12 @@
-# コマンド・操作の早見表
+# コマンド・操作の早見表の移動先
 
-[Home](Home) › [実践ガイド・早見表](Practice)
+[Home](Home) | [技術別目次](Knowledge)
 
-作業中に構文や操作をすぐ確認するためのページである。
+この用途のページは、対象となる技術の「実践」にまとめた。
 
-- [Gitコマンド一覧（用途別）](GitCommand-1)
-- [Gitのブランチ名変更](GitCommand-2)
-- [VSCodeショートカット](VSCodeShortcuts)
-- [pathlib：ファイルパス操作](LibPathlib)
-- [pandas：データ操作](LibPandas)
-- [tkinter：入力値の取得とstrip](method)
-- [HTML・FastAPI連携の基礎メモ](HtmlOverview)
-- [SQL：検索条件の早見表・実践例](SQL-Search-Examples)
-- [SQL：INSERT・UPDATE・DELETEの比較](SQL-Operation-Comparison)
-- [SQL：結合と副問い合わせのまとめ](SQL-Join-Summary)
-
-## 関連する知識
-
-- [知識・基礎の目次](Knowledge)
+- [Pythonの実践](Python-Index#実践)
+- [HTMLの実践](HTML-Index#実践)
+- [Gitの実践](Git-Index#実践)
+- [SQLの実践](SQL-Index#実践)
+- [Markdownの実践](Markdown-Index#実践)
+- [VSCodeの実践](VSCode-Index#実践)

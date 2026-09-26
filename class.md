@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [Python](Python-Index)
 
 
 # Python クラス基礎教科書（.md）
@@ -274,4 +274,4 @@ if __name__ == "__main__":
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Pythonの目次](Python-Index) | [Pythonの実践](Python-Index#実践)

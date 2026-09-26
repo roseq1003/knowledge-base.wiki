@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [Python](Python-Index)
 
 # 「モジュールとして実行（`python -m`）」をわかりやすく理解する
 
@@ -109,4 +109,4 @@ Python がやっていること：
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Pythonの目次](Python-Index) | [Pythonの実践](Python-Index#実践)

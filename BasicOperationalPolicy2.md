@@ -1,4 +1,4 @@
-[Home](Home) › [開発・運用の手順](Practice-Workflow)
+[Home](Home) › [Git](Git-Index)
 
 > 運用例：固定の `fix/all` を開発用、`main` を配布用に使う方式である。適用するプロジェクトを決めて利用する。
 
@@ -233,4 +233,4 @@ tag = 出荷した製品番号
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Gitの目次](Git-Index) | [Gitの実践](Git-Index#実践)

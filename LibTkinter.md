@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [Python](Python-Index)
 
 
 # Tkinter 基礎まとめ
@@ -419,4 +419,4 @@ root.mainloop()
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice) | [テンプレート・再利用コード](Practice-Templates)
+[Pythonの目次](Python-Index) | [Pythonの実践](Python-Index#実践)

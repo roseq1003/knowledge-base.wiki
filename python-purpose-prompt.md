@@ -1,4 +1,4 @@
-[Home](Home) › [テンプレート・再利用コード](Practice-Templates)
+[Home](Home) › [Python](Python-Index)
 
 
 # 🐍 Python開発向けプロンプト集（実務特化版）
@@ -178,4 +178,4 @@ Pythonによる業務アプリ、スクリプト、データ処理、API開発�
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Pythonの目次](Python-Index) | [Pythonの実践](Python-Index#実践)

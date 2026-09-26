@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [開発・設計](Development-Index)
 
 
 # UI を用いたシステム開発の基本（図解つき・初心者向け）
@@ -285,4 +285,4 @@ your_app/
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[開発・設計の目次](Development-Index) | [開発・設計の実践](Development-Index#実践)

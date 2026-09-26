@@ -1,4 +1,4 @@
-[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+[Home](Home) › [Python](Python-Index)
 
 
 # 📁 Python `pathlib` チートシート
@@ -192,4 +192,4 @@ DB_PATH = ROOT / "data" / "lifelog.db"
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Pythonの目次](Python-Index) | [Pythonの実践](Python-Index#実践)

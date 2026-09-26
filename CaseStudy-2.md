@@ -1,4 +1,4 @@
-[Home](Home) › [トラブル対処](Practice-Troubleshooting)
+[Home](Home) › [Git](Git-Index)
 
 git を間違った場所に作ってしまったときの対処方法
 1. まず状況確認（安全チェック）
@@ -83,4 +83,4 @@ Shellgit config --global --add safe.directory /repo/pathその他の行を表示
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Gitの目次](Git-Index) | [Gitの実践](Git-Index#実践)

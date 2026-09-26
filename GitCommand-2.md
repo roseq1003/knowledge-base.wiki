@@ -1,4 +1,4 @@
-[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+[Home](Home) › [Git](Git-Index)
 
 ## ブランチ名変更
 ```
@@ -11,4 +11,4 @@ git push origin --delete old-branch-name
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Gitの目次](Git-Index) | [Gitの実践](Git-Index#実践)

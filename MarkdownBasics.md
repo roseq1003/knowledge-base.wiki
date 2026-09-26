@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [Markdown](Markdown-Index)
 
 # Markdown：書き方と表示結果
 

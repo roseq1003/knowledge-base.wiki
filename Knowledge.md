@@ -1,48 +1,66 @@
-# 知識・基礎
+# 技術別目次
 
-[Home](Home) | [実践ガイド・早見表](Practice)
+[Home](Home)
 
-概念や仕組みを理解するための入口である。作業手順やコマンドを探す場合は、実践側の目次を参照する。
+解説と実践を技術ごとにまとめている。各カテゴリ末尾の「実践」から、作業手順や早見表へ進める。
 
-## IT・設計の基礎
+## [Python](Python-Index)
 
-- [共通用語](CommonTerms)
-- [UIを用いたシステム開発の考え方](UI-development)
-
-## Python
+### 基本・言語仕様
 
 - [Python概要](PythonOverview)
-- [Pythonの実行とパッケージ管理](PythonBasics-1)
+- [実行とパッケージ管理](PythonBasics-1)
 - [python -mの仕組み](PythonBasics-2)
 - [無名関数](anonymous-function)
 - [クラス](class)
 - [属性・プロパティ・メソッド](classEx)
+
+### GUIの仕組み
+
 - [tkinterの基礎](LibTkinter)
 - [EntryとStringVarの仕組み](LibTkinterEnt)
 
-関連する実践：[環境構築](Practice-Setup)・[ライブラリの早見表](Practice-Reference)・[再利用コード](Practice-Templates)
+### 実践
 
-## HTML
+- [新規Pythonプロジェクトの立ち上げ（Windows・VSCode）](StartUpPJ)
+- [pathlib：ファイルパス操作の早見表](LibPathlib)
+- [pandas：データ操作の早見表・前処理テンプレート](LibPandas)
+- [tkinter：入力値の取得とstrip](method)
+- [tkinterの実用テンプレートと実装例](LibTkinter)
+- [Python開発向けプロンプト集](python-purpose-prompt)
+
+## [HTML](HTML-Index)
+
+### 基本・仕組み
 
 - [HTML概要](HtmlOverview)
 - [HTML・CSS：div・span・small・セレクタ](HtmlBasics2)
 
-## Git
+### 実践
+
+- [HTML・FastAPI連携の基礎メモとコード例](HtmlOverview)
+- [UIを用いたシステム開発の考え方](UI-development)
+
+## [Git](Git-Index)
+
+### 基本・仕組み
 
 - [Git概要](GitOverview)
 - [ブランチの考え方](GitBranch)
 
-関連する実践：[開発フロー](Practice-Workflow)・[コマンド一覧](GitCommand-1)・[トラブル対処](Practice-Troubleshooting)
+### 実践
 
-## Markdown
+- [Gitコマンド一覧（用途別）](GitCommand-1)
+- [ブランチ名の変更](GitCommand-2)
+- [コミットからプッシュまで](CaseStudy-1)
+- [GitHub Flowの開発フロー](Operating-procedures)
+- [GitLab・個人開発：作業ごとのfixブランチとMR](BasicOperationalPolicy)
+- [固定のfix/allブランチを使う開発フロー](BasicOperationalPolicy2)
+- [間違った場所でgit initした場合](CaseStudy-2)
 
-- [Markdown：書き方と表示結果](MarkdownBasics)
-  - [リンクと画像](Markdown-Links)
-  - [コードとエスケープ](Markdown-Code)
-  - [表の書き方](Markdown-Tables)
-  - [Wikiで使う応用表現](Markdown-Advanced)
+## [SQL](SQL-Index)
 
-## SQL
+### 基本・仕組み
 
 - [SQL概要](SQLOverview)
 - [① データの検索](SerchMethod)
@@ -76,4 +94,49 @@
   - [結合条件・1対多・NULLの注意点](SQL-Join-Pitfalls)
   - [結合と副問い合わせのまとめ](SQL-Join-Summary)
 
-検索・操作・結合の3分類を維持している。手順やまとめは[実践側の早見表](Practice-Reference)からも開ける。
+### 実践
+
+- [検索条件の早見表・実践例](SQL-Search-Examples)
+- [INSERT・UPDATE・DELETEの比較](SQL-Operation-Comparison)
+- [更新処理の手順・まとめ](SQL-Operation-Practice)
+- [インラインビューの実践例](InlineView)
+- [検索結果の登録：INSERT ... SELECT](SQL-Insert-Select)
+- [結合条件・1対多・NULLの注意点](SQL-Join-Pitfalls)
+- [結合と副問い合わせのまとめ](SQL-Join-Summary)
+
+## [Markdown](Markdown-Index)
+
+### 書き方と表示結果
+
+- [Markdownの基本](MarkdownBasics)
+- [リンクと画像](Markdown-Links)
+- [コードとエスケープ](Markdown-Code)
+- [表の書き方](Markdown-Tables)
+- [チェックリスト・折りたたみ・図・注記](Markdown-Advanced)
+
+### 実践
+
+- [技術メモ・手順書テンプレート](Markdown)
+
+## [VSCode](VSCode-Index)
+
+### 実践
+
+- [ショートカットの早見表](VSCodeShortcuts)
+- [新規Pythonプロジェクトの立ち上げ（Pythonカテゴリ）](StartUpPJ)
+
+## [開発・設計](Development-Index)
+
+### 共通の考え方・用語
+
+- [共通用語](CommonTerms)
+- [UIを用いたシステム開発の考え方](UI-development)
+
+### 実践
+
+- [開発向けプロンプト集](development-purpose-prompt)
+- [業務改善・資料作成向けプロンプト集](general-purpose-prompt)
+
+---
+
+[個人メモ・下書き・作成予定](Wiki-Notes)

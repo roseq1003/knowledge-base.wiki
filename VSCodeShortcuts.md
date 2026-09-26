@@ -1,4 +1,4 @@
-[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+[Home](Home) › [VSCode](VSCode-Index)
 
 # ✨ VS Code ショートカット豪華版（Windows向け）
 Python / Markdown / Git をよく使う人のための **実戦チートシート**  
@@ -173,4 +173,4 @@ Python / Markdown / Git をよく使う人のための **実戦チートシー�
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[VSCodeの目次](VSCode-Index) | [VSCodeの実践](VSCode-Index#実践)

@@ -1,4 +1,4 @@
-[Home](Home) › [環境構築・プロジェクト開始](Practice-Setup)
+[Home](Home) › [Python](Python-Index)
 
 > 対象：Windows・VSCode・Python。既存のパッケージ作成スクリプトとVSCodeタスクを使う手順である。
 
@@ -45,4 +45,4 @@ python -m venv venv
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Pythonの目次](Python-Index) | [Pythonの実践](Python-Index#実践)

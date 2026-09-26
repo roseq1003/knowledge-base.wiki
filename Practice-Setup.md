@@ -1,12 +1,8 @@
-# 環境構築・プロジェクト開始
+# 環境構築・プロジェクト開始の移動先
 
-[Home](Home) › [実践ガイド・早見表](Practice)
+[Home](Home) | [技術別目次](Knowledge)
 
-開発を始めるときに使う準備手順である。
+この用途のページは、対象となる技術の「実践」にまとめた。
 
-- [新規Pythonプロジェクトの立ち上げ（Windows・VSCode）](StartUpPJ)
-
-## 関連する知識
-
-- [Python概要](PythonOverview)
-- [Pythonの実行とパッケージ管理](PythonBasics-1)
+- [Pythonの実践](Python-Index#実践)
+- [VSCodeの実践](VSCode-Index#実践)

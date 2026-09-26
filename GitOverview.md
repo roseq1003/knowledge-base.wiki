@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [Git](Git-Index)
 ---
 **●参考にした本**<br>
 湊川あい『わかばちゃんと学ぶGit使い方入門』DQNEO監修，改訂2版，シーアンドアール研究所，2021年
@@ -91,4 +91,4 @@ GitHub を使う場合、プルリクでレビューしながら main に統合�
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice) | [開発・運用の手順](Practice-Workflow)
+[Gitの目次](Git-Index) | [Gitの実践](Git-Index#実践)

@@ -1,4 +1,4 @@
-[Home](Home) › [コマンド・操作の早見表](Practice-Reference)
+[Home](Home) › [Git](Git-Index)
 
 # 🌱 Git コマンドまとめ（用途別）
 
@@ -419,4 +419,4 @@ git log main..fix/<修正名> --oneline
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Gitの目次](Git-Index) | [Gitの実践](Git-Index#実践)

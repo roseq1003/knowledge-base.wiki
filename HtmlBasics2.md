@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [HTML](HTML-Index)
 
 # HTML/CSS初心者メモ：`div`・`span`・`small`・CSSセレクタ
 
@@ -956,4 +956,4 @@ CSSは基本的に、
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[HTMLの目次](HTML-Index) | [HTMLの実践](HTML-Index#実践)

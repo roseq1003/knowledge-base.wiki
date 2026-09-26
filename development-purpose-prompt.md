@@ -1,4 +1,4 @@
-[Home](Home) › [テンプレート・再利用コード](Practice-Templates)
+[Home](Home) › [開発・設計](Development-Index)
 
 
 # 🧑‍💻 プログラム開発系プロンプト例 集（汎用版）
@@ -178,4 +178,4 @@
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[開発・設計の目次](Development-Index) | [開発・設計の実践](Development-Index#実践)

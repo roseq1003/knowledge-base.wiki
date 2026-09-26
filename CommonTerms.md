@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [開発・設計](Development-Index)
 
 # 共通用語まとめ
 ---
@@ -64,4 +64,4 @@ def select_file(var: tk.StringVar, title="ファイルを選択",
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[開発・設計の目次](Development-Index) | [開発・設計の実践](Development-Index#実践)

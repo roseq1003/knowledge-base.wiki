@@ -1,4 +1,4 @@
-[Home](Home) › [開発・運用の手順](Practice-Workflow)
+[Home](Home) › [Git](Git-Index)
 
 > 運用例：GitLab・個人開発向け。変更ごとに作業ブランチを作り、MRで取り込む方式である。
 
@@ -126,4 +126,4 @@ chore/cleanup-scripts
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Gitの目次](Git-Index) | [Gitの実践](Git-Index#実践)

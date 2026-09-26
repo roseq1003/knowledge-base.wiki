@@ -1,4 +1,4 @@
-[Home](Home) › [知識・基礎](Knowledge)
+[Home](Home) › [Git](Git-Index)
 
 ```
 🌿 ブランチとは？
@@ -143,4 +143,4 @@ main にマージ
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice) | [開発・運用の手順](Practice-Workflow)
+[Gitの目次](Git-Index) | [Gitの実践](Git-Index#実践)

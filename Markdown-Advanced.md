@@ -1,4 +1,4 @@
-[Home](Home) › [Markdownの基礎](MarkdownBasics)
+[Home](Home) › [Markdown](Markdown-Index) › [Markdownの基礎](MarkdownBasics)
 
 # Markdown：Wikiで使う応用表現
 

@@ -1,4 +1,4 @@
-[Home](Home) › [開発・運用の手順](Practice-Workflow)
+[Home](Home) › [Git](Git-Index)
 
 # GitHub Flow の実際の1日
 
@@ -163,4 +163,4 @@ main に merge → 自動デプロイ
 
 ---
 
-[知識・基礎](Knowledge) | [実践ガイド・早見表](Practice)
+[Gitの目次](Git-Index) | [Gitの実践](Git-Index#実践)

@@ -1,4 +1,4 @@
-[Home](Home) › [実践ガイド・早見表](Practice) › [テンプレート](Practice-Templates)
+[Home](Home) › [Markdown](Markdown-Index)
 
 # Markdown：技術メモ・手順書テンプレート
 
@@ -116,4 +116,4 @@ print("Hello")
 - リンク先を開けるか。
 - 表・リスト・コードが意図した表示になっているか。
 
-[Markdownの基礎](MarkdownBasics) | [テンプレート一覧](Practice-Templates)
+[Markdownの基礎](MarkdownBasics) | [Markdownの実践](Markdown-Index#実践)

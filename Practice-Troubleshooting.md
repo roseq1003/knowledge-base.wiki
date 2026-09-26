@@ -1,13 +1,8 @@
-# トラブル対処
+# トラブル対処の移動先
 
-[Home](Home) › [実践ガイド・早見表](Practice)
+[Home](Home) | [技術別目次](Knowledge)
 
-問題が起きたときに確認する対処例である。
+この用途のページは、対象となる技術の「実践」にまとめた。
 
-- [間違った場所でgit initした場合](CaseStudy-2)
-- [SQL：結合条件・1対多・NULLの注意点](SQL-Join-Pitfalls)
-
-## 関連する知識
-
-- [Git概要](GitOverview)
-- [表の結合と副問い合わせ](TableMerge)
+- [Gitの実践](Git-Index#実践)
+- [SQLの実践](SQL-Index#実践)
