@@ -2,7 +2,7 @@
 
 [Home](Home) › [実践ガイド・早見表](Practice)
 
-目的に合う運用方式を選んで参照してください。以下はそれぞれ異なる運用例です。
+目的に合う運用方式を選んで参照する。以下はそれぞれ異なる運用例である。
 
 - [GitHub Flowの開発フロー](Operating-procedures)
 - [GitLab・個人開発：作業ごとのfixブランチとMR](BasicOperationalPolicy)

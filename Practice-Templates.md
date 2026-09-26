@@ -2,7 +2,7 @@
 
 [Home](Home) › [実践ガイド・早見表](Practice)
 
-繰り返し使うプロンプトや、既存の解説に含まれるコード例への入口です。
+繰り返し使うプロンプトや、既存の解説に含まれるコード例への入口である。
 
 - [開発向けプロンプト集](development-purpose-prompt)
 - [Python開発向けプロンプト集](python-purpose-prompt)

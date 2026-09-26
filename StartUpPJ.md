@@ -1,6 +1,6 @@
 [Home](Home) › [環境構築・プロジェクト開始](Practice-Setup)
 
-> 対象：Windows・VSCode・Python。既存のパッケージ作成スクリプトとVSCodeタスクを使う手順です。
+> 対象：Windows・VSCode・Python。既存のパッケージ作成スクリプトとVSCodeタスクを使う手順である。
 
 ## 前提として、VSCodeでタスク構成の設定とパッケージ作成スクリプト(.py)のDLが必要。たぶん下のURLみればすぐできる。<br>
 https://github.com/roseq1003/knowledge-base/tree/main/create_package

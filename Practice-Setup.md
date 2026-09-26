@@ -2,7 +2,7 @@
 
 [Home](Home) › [実践ガイド・早見表](Practice)
 
-開発を始めるときに使う準備手順です。
+開発を始めるときに使う準備手順である。
 
 - [新規Pythonプロジェクトの立ち上げ（Windows・VSCode）](StartUpPJ)
 
