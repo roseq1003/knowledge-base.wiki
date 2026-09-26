@@ -26,10 +26,14 @@
   - [tkinterひな型](GenPurTkinter)
 - [インスタンス属性、プロパティ、メソッドなど](classEx)
 
-## HTML
+## 🌐HTML
 - [HTML概要](HtmlOverview)
-  - [HTML基本](HtmlBasics)
-  - [HTML基本2](HtmlBasics2)
+  - [基本](HtmlBasics)
+  - [基本2](HtmlBasics2)
+
+## 🗄️SQL
+- [SQL概要](SqlOverview)
+  -[データの検索](SerchMethod)
 
 ## 🌱 Git
 - [Git概要](GitOverview)
