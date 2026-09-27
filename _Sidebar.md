@@ -57,7 +57,7 @@
 - [コミットからプッシュまで](CaseStudy-1)
 - [GitHub Flowの開発フロー](Operating-procedures)
 - [GitLab・個人開発：作業ごとのfixブランチとMR](BasicOperationalPolicy)
-- [固定のfix/allブランチを使う開発フロー](BasicOperationalPolicy2)
+- [dev・fix・mainで段階を分ける開発フロー](BasicOperationalPolicy2)
 - [間違った場所でgit initした場合](CaseStudy-2)
 
 ## 🗄️ SQL
