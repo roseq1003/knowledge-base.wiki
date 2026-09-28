@@ -13,6 +13,7 @@
 - [クラス](class)
 - [属性・プロパティ・メソッド](classEx)
 - [デコレータ](decorator)
+- [デコレータ2](decorator2)
 
 ### GUIの仕組み
 
