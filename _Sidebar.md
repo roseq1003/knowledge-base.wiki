@@ -12,6 +12,7 @@
 - [無名関数](anonymous-function)
 - [クラス](class)
 - [属性・プロパティ・メソッド](classEx)
+- [デコレータ](decorator)
 
 ### GUIの仕組み
 
