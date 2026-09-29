@@ -100,6 +100,18 @@
   - [JOINと副問い合わせの使い分け](SQL-Join-Selection)
   - [結合条件・1対多・NULLの注意点](SQL-Join-Pitfalls)
   - [結合と副問い合わせのまとめ](SQL-Join-Summary)
+- [④ 代表的な関数](SQL-Functions)
+  - [CONCAT・SUBSTRING：文字列の連結と切り出し](SQL-Functions-Strings)
+  - [ROUND・TRUNC・MOD：数値の丸めと余り](SQL-Functions-Numbers)
+  - [DATE_FORMAT・DATEPART：日付の整形と取り出し](SQL-Functions-Dates)
+  - [TO_CHAR・TO_NUMBER：文字列と数値の変換](SQL-Functions-Conversion)
+  - [NVL：NULLを別の値に置き換える](SQL-Functions-Null)
+  - [SUM・AVG・COUNT：合計・平均・件数](SQL-Functions-Aggregates)
+  - [GROUP BY句：グループごとの集計](SQL-Functions-Group-By)
+  - [HAVING句：集計結果の絞り込み](SQL-Functions-Having)
+  - [UNION：検索結果をまとめる](SQL-Functions-Union)
+  - [MINUS：一方にだけ存在する行を取り出す](SQL-Functions-Minus)
+  - [INTERSECT：両方に共通する行を取り出す](SQL-Functions-Intersect)
 
 ### 実践
 
