@@ -14,6 +14,7 @@
 - [属性・プロパティ・メソッド](classEx)
 - [デコレータ](decorator)
 - [デコレータ2](decorator2)
+- [with の使い方](howtousewith)
 
 ### GUIの仕組み
 
