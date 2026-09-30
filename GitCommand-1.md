@@ -6,6 +6,8 @@
 **「コマンド」「説明」「どんな時に使うか（Use Case）」**
 の3点で整理しています。
 
+READMEの同期で困った場合は、[GitHubでREADMEを直接編集した後の競合解決](#readme-conflict)を参照する。
+
 ---
 
 # 📘 1. リポジトリ操作（Repository）
@@ -185,11 +187,41 @@ git merge --no-ff fix/local-operation
 ---
 
 ## ■ git rebase
+
 ```bash
-git rebase main
+# 作業ブランチにいることと、未コミットの変更がないことを確認
+git status
+git branch --show-current
+git fetch origin
+git rebase origin/main
 ```
-**説明**：履歴を上書き（積み直し）して整理  
-**どんな時に使う？**：履歴を綺麗にしたい時（中級者向け）
+
+**説明**：現在のブランチ側のコミットを、指定した基点の後ろへ順に適用し直す。たとえば作業ブランチにいる状態なら、その作業を最新の `origin/main` の後ろに積み直す。mainに作業ブランチをマージする操作ではない。
+
+**どんな時に使う？**：まだ共有していないローカルのコミットに、GitHub側の更新を取り込みたい時。分岐した履歴を直線にできるが、同じ箇所の変更は手動での競合解決が必要になる。
+
+```text
+前：A---B---R       origin/main
+         \
+          L1---L2  作業ブランチ
+
+後：A---B---R---L1'---L2'  作業ブランチ
+           ^
+           origin/main
+```
+
+RはGitHub側の更新、L1・L2は手元の変更である。適用し直したL1'・L2'はコミットIDが変わる。`git rebase main` が基点にするのはローカルのmainであり、GitHubの最新版とは限らない。`fetch` のあとで `origin/main` を指定すると、取得したリモートの状態を基点にできる。
+
+**mergeとの使い分け**：
+
+| 方法 | 履歴の扱い | 主な使いどころ |
+| --- | --- | --- |
+| rebase | 自分側のコミットを作り直して積み直す | 未pushの個人作業 |
+| merge | 既存コミットを保ち、分岐時はマージコミットで統合する | 共有済みのブランチ |
+
+**競合したら**：ファイルを編集して正しい内容にする → `git add <ファイル>` → `git rebase --continue`。途中で取りやめる場合は `git rebase --abort`。具体例は下の[README競合の解決手順](#readme-conflict)を参照する。
+
+参考：[Git公式：rebase](https://git-scm.com/docs/git-rebase)。
 
 ---
 
@@ -267,13 +299,28 @@ git pull origin main
 
 ---
 
-## ■ git pull --rebase（任意・中級寄り）
+## ■ git pull --rebase
+
 ```bash
+# main上で、未コミットの変更がない場合
 git pull --rebase origin main
 ```
-**説明**：取得後に rebase で反映し、履歴を直線的にする  
-**どんな時に使う？**：履歴をなるべく一直線にしたい時  
-**注意**：慣れるまでは通常の `git pull` でOK
+
+**説明**：リモートのmainを取得し、現在のブランチのコミットをその後ろに積み直す。基本的な使い方は `git fetch origin` → `git rebase origin/main` をまとめたものである。
+
+**どんな時に使う？**：GitHubでREADMEを更新した後、手元にも未pushのコミットがあり、両方の変更を取り込みたい時。
+
+**注意**：このコマンドはmainへ自動で切り替えるものではない。作業ブランチで実行すれば、その作業ブランチを更新する。競合時は通常のrebaseと同じく、修正・add・`git rebase --continue` で進める。
+
+引数なしの `git pull` の統合方式は設定にも依存する。目的に応じて方式を明示すると分かりやすい。
+
+| コマンド | 動作 |
+| --- | --- |
+| `git pull --ff-only origin main` | 履歴が分岐していなければ進める。分岐していれば停止する |
+| `git pull --rebase origin main` | 取得してrebaseする |
+| `git pull --no-rebase origin main` | 取得してmergeする |
+
+参考：[Git公式：pull](https://git-scm.com/docs/git-pull)。
 
 ---
 
@@ -368,7 +415,7 @@ git rebase origin/main
 
 **説明**：main 側の変更を fix ブランチへ取り込む  
 **どんな時に使う？**：作業が長引いて main が進んでしまった時、コンフリクトを小さく保ちたい時  
-**おすすめ**：まずは A（merge）でOK
+**おすすめ**：まずは A（merge）でOK。Bは未共有のコミットを積み直す場合に使う。競合時の続行・中止は[README競合の解決手順](#readme-conflict)を参照する。
 
 ---
 
@@ -405,6 +452,202 @@ git log main..fix/<修正名> --oneline
 ```
 **説明**：fix ブランチにだけ存在するコミットを一覧表示  
 **どんな時に使う？**：取り込まれるコミットをざっと確認したい時
+
+---
+
+<a id="readme-conflict"></a>
+
+# 📘 9. GitHubでREADMEを直接編集した後の競合解決
+
+## ■ 何が起きているのか
+
+GitHubの画面でREADMEを編集して保存すると、保存先のブランチにコミットが追加される。手元でも同じブランチから別のコミットを作ると履歴が分岐する。
+
+```text
+       R  origin/main：GitHubでREADMEを変更
+      /
+A---B
+      \
+       L  main：ローカルでも変更してコミット
+```
+
+この状態のpushは `non-fast-forward` や `fetch first` として拒否されることがある。これは「先にリモートの更新を取り込む必要がある」という意味であり、まだ本文の競合が起きたとは限らない。取り込み時に同じ行や近い箇所の変更をGitが自動統合できない場合に、`CONFLICT` が発生する。
+
+## ■ 状況別の選び方
+
+| 状況 | 使う方法 |
+| --- | --- |
+| 手元に独自のコミットも未コミット変更もない | `git pull --ff-only origin main` |
+| 手元に未pushのコミットがある | rebaseで取り込む（手順A） |
+| 既に他の人と共有している履歴を保ちたい | mergeで取り込む（手順B） |
+| 手元の変更をまだコミットしていない | 先にコミットするかstashで退避する（手順C） |
+
+以下はリモート名が `origin`、GitHubで編集したブランチと現在のブランチが `main` の例である。masterや別ブランチなら名前を読み替える。作業ブランチへmainの変更を取り込む場合は、その作業ブランチにいる状態で実行し、最後のpush先も作業ブランチにする。
+
+## ■ 最初に状態を見る
+
+```bash
+git status
+git branch --show-current
+git fetch origin
+git log --oneline --graph --decorate --all -12
+```
+
+すでにrebaseやmergeの途中なら、新しいpullを重ねず、進行中の処理を続行するか中止する。未コミット変更がある場合は、先に手順Cを行う。エディタ上の未保存ファイルも保存しておく。
+
+## ■ 手順A：未pushのコミットをrebaseする
+
+### 1. 取り込む
+
+作業ツリーがきれいなmainで実行する。
+
+```bash
+git fetch origin
+git rebase origin/main
+```
+
+競合せず完了したら「4. 確認してpushする」へ進む。競合した場合は処理が途中で止まるので、次の手順を行う。
+
+### 2. READMEの競合箇所を編集する
+
+```bash
+git status
+git diff --name-only --diff-filter=U
+```
+
+README.mdに次のような印が付いている場合がある。
+
+```text
+<<<<<<< HEAD
+起動方法：python -m app
+=======
+起動方法：python app.py
+>>>>>>> abc1234 (ローカルで起動手順を変更)
+```
+
+このrebase例では、上側はリモートの更新を含む積み直し先、下側は現在適用中のローカルコミットの変更である。実際の表示やマーカーの形式は設定によって異なる。
+
+正しい起動方法を確認し、必要な説明を残して編集する。たとえば正しい構成が `python -m app` なら、完成形は次のようにできる。
+
+```text
+起動方法：プロジェクトのルートで python -m app を実行する。
+```
+
+`<<<<<<<`・`=======`・`>>>>>>>` は削除する。両方の文章を組み合わせる場合もあれば、片方を採用する場合もある。印だけを消して矛盾した説明を残さないようにする。
+
+VSCodeなどの「Current／Incoming」「ours／theirs」は、rebase時には通常のmergeと対応の捉え方が異なる。名前だけで「自分の変更」と判断せず、内容を読んで選ぶ。
+
+### 3. 解決済みとして登録し、続行する
+
+```bash
+git add README.md
+git diff --cached
+git diff --cached --check
+git rebase --continue
+```
+
+他にも競合ファイルがあれば、それぞれ修正してaddする。`git add` はこの場面では「競合を解決した」とGitに伝える操作でもある。
+
+コミットメッセージのエディタが開いたら、内容を確認して保存・終了する。別のコミットで再び止まった場合も、修正 → add → continueを繰り返す。rebase中は通常の `git commit` で代用せず、`--continue` を使う。
+
+### 4. 確認してpushする
+
+```bash
+git status
+git log --oneline --graph --decorate -8
+git push origin main
+```
+
+rebaseが完了したこと、READMEの表示とコマンドの説明が正しいことを確認する。未pushのコミットを積み直しただけなら、通常のpushでよい。確認中にリモートがさらに更新されて拒否された場合は、改めてfetchして差分を確認する。
+
+### 5. 途中で取りやめる場合
+
+```bash
+git rebase --abort
+```
+
+進行中のrebaseを中止し、開始前に戻す。完了後のrebaseを取り消すコマンドではない。
+
+`git rebase --skip` は「エラーを無視して続ける」操作ではなく、現在適用中のコミットを飛ばす操作である。そのコミットの変更が不要、または既に取り込まれていると確認できた場合だけ使う。
+
+## ■ 手順B：mergeで両方の履歴を残す
+
+rebaseを始めている場合は、先に `git rebase --abort` で中止する。作業ツリーがきれいな状態から実行する。
+
+```bash
+git fetch origin
+git merge origin/main
+```
+
+競合がなければそのまま統合が完了する。競合した場合はREADMEを編集してから次を実行する。
+
+```bash
+git add README.md
+git diff --cached
+git diff --cached --check
+git merge --continue
+```
+
+エディタが開いたらマージコミットのメッセージを保存・終了する。完了後は `git status` と本文を確認し、`git push origin main` で反映する。
+
+途中でやめる場合は `git merge --abort` を使う。今回のように履歴が分岐していれば、mergeは両方の履歴を親に持つマージコミットを作る。片方が単に先に進んでいるだけなら、通常はfast-forwardになる。
+
+参考：[Git公式：merge](https://git-scm.com/docs/git-merge)。
+
+## ■ 手順C：まだコミットしていない変更がある
+
+変更を残したい場合は、内容を確認してコミットしてから手順AまたはBへ進む。まだコミットにしたくない作業は、stashに一時退避する方法もある。
+
+```bash
+git stash push -u -m "README同期前の作業"
+git status
+git pull --ff-only origin main
+```
+
+この例は手元に独自のコミットがない場合である。独自のコミットもあれば、退避後に手順AまたはBで取り込む。`-u` は未追跡ファイルも対象にするが、ignoreされているファイルは含まない。
+
+取り込みが完了してから、退避した変更を戻す。
+
+```bash
+git stash list
+git stash apply 'stash@{0}'
+```
+
+ここでは、直前に作成したstashが `stash@{0}` であることを確認する。`apply` は退避データを残したまま復元するため、内容を確認してから整理できる。
+
+復元時にもREADMEが競合する場合がある。その場合は編集して `git add README.md` を行い、通常のコミットで確定する。stashの復元には `rebase --continue` は使わない。
+
+```bash
+git diff --cached
+git commit -m "docs: READMEのローカル変更を反映"
+git push origin main
+```
+
+競合せず復元できた場合も、必要なファイルをaddしてからコミットする。すべての退避対象が正しく戻り、必要な変更を保存できたことを確認してから、該当stashを削除する。
+
+```bash
+git stash list
+git stash drop 'stash@{0}'
+```
+
+別のstashを追加していた場合は番号が変わるので、削除対象を確認する。
+
+参考：[Git公式：stash](https://git-scm.com/docs/git-stash)。
+
+## ■ 強制pushが必要になるケースとの区別
+
+このREADME同期のために、最初から `git push --force` を使わない。取り込んでいないGitHub側の履歴を失わせる可能性がある。
+
+既にpushした「自分専用の作業ブランチ」を意図してrebaseした場合は、更新に `--force-with-lease` が必要になることがある。他の人がその履歴を使っていないか、チームの方針に合うかを確認する。
+
+```bash
+# 自分専用の作業ブランチの履歴を意図して更新する場合に限る例
+git push --force-with-lease origin fix/readme
+```
+
+`--force-with-lease` は、リモートが期待した状態のままかを確認する仕組みである。内容の正しさまで保証しない。未共有のコミットならrebase、既に共有した履歴を保つならmergeを選び、通常のpushで取り込む。保護されたmainへ直接pushできない場合は、作業ブランチをpushしてPRで反映する。
+
+参考：[Git公式：push](https://git-scm.com/docs/git-push)。
 
 ---
 
