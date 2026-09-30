@@ -56,6 +56,7 @@
 ### 実践
 
 - [Gitコマンド一覧（用途別）](GitCommand-1)
+- [コミット時のコメントお作法](CommitComment)
 - [コミットからプッシュまで](CaseStudy-1)
 - [間違った場所でgit initした場合](CaseStudy-2)
 - [個人開発ブランチ運用方針](BasicOperationalPolicy)
