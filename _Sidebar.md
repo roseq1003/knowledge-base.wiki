@@ -57,9 +57,8 @@
 
 - [Gitコマンド一覧（用途別）](GitCommand-1)
 - [コミットからプッシュまで](CaseStudy-1)
-- [GitLab・個人開発：作業ごとのfixブランチとMR](BasicOperationalPolicy)
-- [dev・fix・mainで段階を分ける開発フロー](BasicOperationalPolicy2)
 - [間違った場所でgit initした場合](CaseStudy-2)
+- [個人開発ブランチ運用方針](BasicOperationalPolicy)
 
 ## 🗄️ SQL
 
