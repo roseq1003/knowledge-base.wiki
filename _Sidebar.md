@@ -58,7 +58,6 @@
 - [Gitコマンド一覧（用途別）](GitCommand-1)
 - [ブランチ名の変更](GitCommand-2)
 - [コミットからプッシュまで](CaseStudy-1)
-- [GitHub Flowの開発フロー](Operating-procedures)
 - [GitLab・個人開発：作業ごとのfixブランチとMR](BasicOperationalPolicy)
 - [dev・fix・mainで段階を分ける開発フロー](BasicOperationalPolicy2)
 - [間違った場所でgit initした場合](CaseStudy-2)
