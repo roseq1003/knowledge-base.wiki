@@ -175,7 +175,7 @@ git merge new-feature
 
 ---
 
-## ■ git merge --no-ff（初心者おすすめ）
+## ■ git merge --no-ff（merge使いたいときに迷ったらおすすめ）
 ```bash
 git merge --no-ff fix/local-operation
 ```
